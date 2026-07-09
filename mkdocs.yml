@@ -1,0 +1,60 @@
+site_name: Documentación Yana
+site_description: Documentación oficial de Yana — Copiloto de Aprendizaje y Enseñanza (evaluación de perfil de egreso UPeU)
+site_author: Romel Gutierrez
+plugins:
+  - search      # <-- IMPORTANTE: Mantén el buscador nativo de MkDocs activo
+  - glightbox   # <-- Agrega esta línea para activar el zoom de imágenes
+theme:
+  name: material
+  language: es
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - toc.integrate
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Cambiar a modo oscuro
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Cambiar a modo claro
+
+markdown_extensions:
+  - admonition
+  - tables
+  - attr_list
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+nav:
+  - Inicio: index.md
+  - "CE03: Infraestructura":
+    - "CE0311 - Entregable 1: Diseño de Red": Infraestructura/entregable1.md
+    - "CE0321 - Entregable 2: Planificación de Seguridad": Infraestructura/entregable2.md
+    - "CE0331 - Entregable 3: Diseño de Centro de Datos": Infraestructura/entregable3.md
+    - "CE0312-CE0313 - Entregable 1: Implementación y Testing de Red": Infraestructura/entregable1-imp.md
+    - "CE0322-CE0324 - Entregable 2: Implementación, Monitoreo y Ética de Seguridad": Infraestructura/entregable2-imp.md
+    - "CE0332-CE0333 - Entregable 3: Implementación y Control de Centro de Datos": Infraestructura/entregable3-imp.md
+  - "CE01: Gestión":
+    - "CE0111-CE0115 - Entregable 1: Diagnóstico Organizacional y Alineamiento Estratégico": Gestion/entregable1.md
+    - "CE0113 - Entregable 2: Business Case del Proyecto": Gestion/entregable2.md
+    - "CE0121-CE0125 - Entregable 3: Plan de Gestión del Proyecto": Gestion/entregable3.md
+    - "CE0131-CE0135 - Entregable 4: Modelado de Procesos AS-IS / TO-BE": Gestion/entregable4.md
+    - "CE0141-CE0145 - Entregable 5: Propuesta de Solución TIC Integrada": Gestion/entregable5.md
+  - "CE02: Software":
+    - "CE021 - Entregable 1: Requerimientos y Diseño del Sistema": Software/entregable1.md
+    - "CE022 - Entregable 2: Plataforma de Datos del Sistema": Software/entregable2.md
+    - "CE023 - Entregable 3: Sistema de Software Funcional Integrado": Software/entregable3.md
+    - "CE024 - Entregable 4: Calidad, Operación y Evolución del Sistema": Software/entregable4.md
+    - "CE0217 - Entregable 5: Presentación, Video pitch y Sustentación Final": Software/entregable5.md
