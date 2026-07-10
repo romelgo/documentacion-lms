@@ -1,0 +1,1466 @@
+<!DOCTYPE html><html lang="es" class="no-js"><head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Documentación oficial de Yana — Copiloto de Aprendizaje y Enseñanza (evaluación de perfil de egreso UPeU)">
+      
+      
+        <meta name="author" content="Romel Gutierrez">
+      
+      
+      
+        <link rel="prev" href="../entregable2/">
+      
+      
+        <link rel="next" href="../entregable1-imp/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>CE0331 - Entregable 3: Diseño de Centro de Datos - Documentación Yana</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <link href="../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#ce0331-entregable-3-diseno-de-centro-de-datos" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href="../.." title="Documentación Yana" class="md-header__button md-logo" aria-label="Documentación Yana" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Documentación Yana
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              CE0331 - Entregable 3: Diseño de Centro de Datos
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="Cambiar a modo oscuro" type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo oscuro" for="__palette_1" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"></path></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="Cambiar a modo claro" type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo claro" for="__palette_0" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"></path></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Buscar">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando búsqueda
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Pestañas" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Inicio
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../entregable1/" class="md-tabs__link">
+          
+  
+  
+  CE03: Infraestructura
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../Gestion/entregable1/" class="md-tabs__link">
+          
+  
+  
+  CE01: Gestión
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../Software/entregable1/" class="md-tabs__link">
+          
+  
+  
+  CE02: Software
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--lifted md-nav--integrated" aria-label="Navegación" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Documentación Yana" class="md-nav__button md-logo" aria-label="Documentación Yana" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
+
+    </a>
+    Documentación Yana
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix="">
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked="">
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE03: Infraestructura
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    CE03: Infraestructura
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../entregable1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0311 - Entregable 1: Diseño de Red
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../entregable2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0321 - Entregable 2: Planificación de Seguridad
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0331 - Entregable 3: Diseño de Centro de Datos
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0331 - Entregable 3: Diseño de Centro de Datos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#1-descripcion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Descripción
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-plantilla-del-producto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Plantilla del Producto
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Plantilla del Producto">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#portada" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Portada
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#resumen-ejecutivo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resumen Ejecutivo
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#seccion-1-definicion-de-arquitectura-tier-iiv" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sección 1: Definición de Arquitectura (Tier I–IV)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#seccion-2-diseno-de-layout-logico" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sección 2: Diseño de Layout (lógico)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#seccion-3-dimensionamiento-de-capacidad" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sección 3: Dimensionamiento de Capacidad
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#seccion-4-incorporacion-de-virtualizacion-cloud-hibrido" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sección 4: Incorporación de Virtualización / Cloud Híbrido
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#anexos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Anexos
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-rubrica-de-evaluacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Rúbrica de Evaluación
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../entregable1-imp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0312-CE0313 - Entregable 1: Implementación y Testing de Red
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../entregable2-imp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0322-CE0324 - Entregable 2: Implementación, Monitoreo y Ética de Seguridad
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../entregable3-imp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0332-CE0333 - Entregable 3: Implementación y Control de Centro de Datos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3">
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE01: Gestión
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    CE01: Gestión
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Gestion/entregable1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0111-CE0115 - Entregable 1: Diagnóstico Organizacional y Alineamiento Estratégico
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Gestion/entregable2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0113 - Entregable 2: Business Case del Proyecto
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Gestion/entregable3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0121-CE0125 - Entregable 3: Plan de Gestión del Proyecto
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Gestion/entregable4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0131-CE0135 - Entregable 4: Modelado de Procesos AS-IS / TO-BE
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Gestion/entregable5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0141-CE0145 - Entregable 5: Propuesta de Solución TIC Integrada
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4">
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE02: Software
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    CE02: Software
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Software/entregable1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE021 - Entregable 1: Requerimientos y Diseño del Sistema
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Software/entregable2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE022 - Entregable 2: Plataforma de Datos del Sistema
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Software/entregable3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE023 - Entregable 3: Sistema de Software Funcional Integrado
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Software/entregable4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE024 - Entregable 4: Calidad, Operación y Evolución del Sistema
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Software/entregable5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0217 - Entregable 5: Presentación, Video pitch y Sustentación Final
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="ce0331-entregable-3-diseno-de-centro-de-datos">CE0331 - Entregable 3: Diseño de Centro de Datos</h1>
+<h2 id="1-descripcion">1. Descripción</h2>
+<p>Este entregable diseña el "centro de datos" de <strong>Yana</strong> bajo un modelo cloud: se justifica la arquitectura sobre AWS (equivalencia con los niveles Tier del Uptime Institute), se define el layout lógico (región, zona de disponibilidad, VPC), se dimensiona la capacidad de cómputo, memoria y almacenamiento para ~200 alumnos, y se documenta el esquema híbrido que combina IaaS (EC2) con servicios SaaS gestionados (Supabase, Gemini).</p>
+<h2 id="2-plantilla-del-producto">2. Plantilla del Producto</h2>
+<h3 id="portada">Portada</h3>
+<ul>
+<li><strong>Título del Proyecto:</strong> Yana — Copiloto de Aprendizaje y Enseñanza</li>
+<li><strong>Línea de Evaluación:</strong> CE03: Infraestructura Tecnológica</li>
+<li><strong>Entregable:</strong> Entregable 3: Diseño de Centro de Datos</li>
+<li><strong>Responsable:</strong> Romel Gutierrez</li>
+<li><strong>Semestre:</strong> 2026-I</li>
+<li><strong>Fecha:</strong> Junio 2026</li>
+</ul>
+<h3 id="resumen-ejecutivo">Resumen Ejecutivo</h3>
+<p>Construir un centro de datos físico para una academia de 200 alumnos es económicamente inviable (UPS, climatización, cableado certificado, personal). El diseño de Yana adopta el <strong>centro de datos como servicio</strong>: la plataforma se aloja en la región AWS <code>us-east-1</code>, cuyos data centers operan con redundancia de energía, refrigeración y red equivalente a <strong>Tier III+</strong> del Uptime Institute, certificados bajo ISO 27001, SOC 2 y PCI DSS.</p>
+<p>Sobre esa base, el proyecto diseña su capa virtual: una instancia EC2 <code>t3.small</code> (2 vCPU, 2 GiB) dimensionada para ~120 usuarios concurrentes con Next.js RSC, almacenamiento EBS gp3 de 30 GiB cifrado, y un modelo <strong>cloud híbrido de servicios</strong>: el cómputo de la aplicación en IaaS (control total) y los datos, autenticación, archivos e IA en SaaS (Supabase, Gemini), que ya operan multi-AZ. El diseño incluye la senda de crecimiento: escala vertical (t3.medium), segunda AZ con balanceador y, a largo plazo, contenedores.</p>
+<h3 id="seccion-1-definicion-de-arquitectura-tier-iiv">Sección 1: Definición de Arquitectura (Tier I–IV)</h3>
+<p><strong>Análisis de necesidad:</strong> el SLA objetivo de Yana es 99.5 % mensual (CE0333). Comparación de opciones:</p>
+<table>
+<thead>
+<tr>
+<th>Opción</th>
+<th>Tier equivalente</th>
+<th>Disponibilidad</th>
+<th>Costo estimado</th>
+<th>Veredicto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Servidor local en la academia</td>
+<td>Tier I (sin redundancia)</td>
+<td>~99 % con cortes de luz frecuentes</td>
+<td>Alto (hardware + UPS + soporte)</td>
+<td>❌ Riesgo y costo</td>
+</tr>
+<tr>
+<td>Colocation en data center local</td>
+<td>Tier II–III</td>
+<td>99.7–99.98 %</td>
+<td>Medio-alto (renta mensual + hardware)</td>
+<td>❌ Sobredimensionado</td>
+</tr>
+<tr>
+<td><strong>AWS us-east-1 (elegida)</strong></td>
+<td><strong>Tier III+ equivalente</strong></td>
+<td>99.99 % de la plataforma física; SLA EC2 99.5 % por instancia</td>
+<td>Bajo y elástico (~35 USD/mes)</td>
+<td>✅ Proporcional al SLA</td>
+</tr>
+</tbody>
+</table>
+<p>La redundancia física (N+1 en energía y climatización, múltiples acometidas eléctricas y de fibra) queda <strong>heredada del proveedor</strong> y certificada en sus informes de conformidad; el proyecto concentra su esfuerzo de diseño en la capa lógica, donde sí tiene control.</p>
+<h3 id="seccion-2-diseno-de-layout-logico">Sección 2: Diseño de Layout (lógico)</h3>
+<pre class="mermaid"><code>flowchart TB
+  subgraph Region["Región AWS us-east-1"]
+    subgraph AZa["Zona de disponibilidad us-east-1a"]
+      subgraph VPC["VPC yana-vpc 10.0.0.0/16"]
+        subgraph PUB["Subred pública 10.0.1.0/24"]
+          EC2["EC2 t3.small — yana-app&lt;br/&gt;Ubuntu 24.04 LTS&lt;br/&gt;Nginx + Node.js 20 + Next.js"]
+          EBS[("EBS gp3 30 GiB&lt;br/&gt;cifrado AES-256")]
+          EC2 --- EBS
+        end
+        PRIV["Subred privada 10.0.2.0/24&lt;br/&gt;(reservada)"]
+      end
+    end
+    AZb["us-east-1b — reservada para HA futura"]
+    S3[("S3 — copias de exportes&lt;br/&gt;y artefactos de despliegue")]
+  end
+
+  SB[("Supabase Cloud (multi-AZ)&lt;br/&gt;PostgreSQL · Auth · Storage")]
+  GM["Google Gemini API"]
+  EC2 --&gt;|TLS| SB
+  EC2 --&gt;|TLS| GM</code></pre>
+<p>El layout físico (racks, pasillos fríos/calientes, PDUs) es responsabilidad de AWS; el documento lo referencia como <em>layout heredado certificado</em> y concentra el detalle en el layout lógico mostrado, que es lo que el proyecto opera.</p>
+<h3 id="seccion-3-dimensionamiento-de-capacidad">Sección 3: Dimensionamiento de Capacidad</h3>
+<p><strong>Base de cálculo:</strong> 200 alumnos + 150 padres + 15 docentes + 3 administrativos ≈ 370 cuentas; concurrencia pico estimada 30 % ≈ <strong>120 usuarios</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Recurso</th>
+<th>Cálculo</th>
+<th>Diseño</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CPU</td>
+<td>Next.js RSC: ~40–60 req/s por vCPU en páginas típicas; pico estimado 15–25 req/s</td>
+<td>2 vCPU (t3.small, burstable: créditos absorben picos)</td>
+</tr>
+<tr>
+<td>RAM</td>
+<td>Node/Next ~600–900 MB + Nginx + SO ~400 MB</td>
+<td>2 GiB (t3.small); umbral de alerta al 80 %</td>
+</tr>
+<tr>
+<td>Almacenamiento</td>
+<td>SO+app+logs ~12 GiB; los archivos de usuarios van a Supabase Storage (no consumen EBS)</td>
+<td>EBS gp3 30 GiB (3000 IOPS base)</td>
+</tr>
+<tr>
+<td>Red</td>
+<td>10–20 Mbps sostenidos (RT-NET-02)</td>
+<td>Hasta 5 Gbps burst de t3 — holgado</td>
+</tr>
+<tr>
+<td>Base de datos</td>
+<td>~370 cuentas, 33 tablas, decenas de MB/año</td>
+<td>Plan gestionado Supabase (escala independiente)</td>
+</tr>
+<tr>
+<td>IA</td>
+<td>Tokens medidos por <code>ai_token_usage</code>; modelo Flash de bajo costo</td>
+<td>Cuota y alertas de presupuesto en Google AI Studio</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Proyección de crecimiento:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Escenario</th>
+<th>Usuarios</th>
+<th>Acción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>+1 academia (400 cuentas)</td>
+<td>~740</td>
+<td>Escala vertical a t3.medium (4 GiB) — cambio de tipo, sin re-arquitectura</td>
+</tr>
+<tr>
+<td>3–5 academias</td>
+<td>~1 500–2 500</td>
+<td>ALB + 2 instancias en 2 AZ (subredes ya reservadas)</td>
+</tr>
+<tr>
+<td>SaaS regional</td>
+<td>&gt; 5 000</td>
+<td>Contenedores (ECS) + CDN CloudFront</td>
+</tr>
+</tbody>
+</table>
+<h3 id="seccion-4-incorporacion-de-virtualizacion-cloud-hibrido">Sección 4: Incorporación de Virtualización / Cloud Híbrido</h3>
+<ul>
+<li><strong>Virtualización:</strong> la instancia EC2 corre sobre el hipervisor AWS Nitro; la AMI dorada de Yana funciona como "plantilla de máquina virtual" reproducible (equivalente a un template de VMware).</li>
+<li><strong>Modelo híbrido de servicios (IaaS + SaaS):</strong></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Capa</th>
+<th>Modelo</th>
+<th>Proveedor</th>
+<th>Beneficio</th>
+<th>Riesgo gestionado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Aplicación web</td>
+<td>IaaS (EC2)</td>
+<td>AWS</td>
+<td>Control total del runtime y costo fijo</td>
+<td>Parches propios (P6)</td>
+</tr>
+<tr>
+<td>Base de datos + Auth + Storage</td>
+<td>SaaS</td>
+<td>Supabase</td>
+<td>Multi-AZ, backups, RLS, sin DBA dedicado</td>
+<td>Dependencia (R6) mitigada con exportes</td>
+</tr>
+<tr>
+<td>IA generativa</td>
+<td>SaaS</td>
+<td>Google Gemini</td>
+<td>Sin GPUs propias; pago por token</td>
+<td>Costos (R8) medidos en BD</td>
+</tr>
+<tr>
+<td>CI/CD</td>
+<td>SaaS</td>
+<td>GitHub Actions</td>
+<td>Automatización sin servidores propios</td>
+<td>Secretos en GitHub Secrets</td>
+</tr>
+</tbody>
+</table>
+<p>Esta separación permite que la pérdida total del cómputo (EC2) <strong>no comprometa los datos</strong>, y que cada capa escale de forma independiente.</p>
+<h3 id="anexos">Anexos</h3>
+<ul>
+<li>Cálculos de dimensionamiento (Sección 3) y proyección de crecimiento.</li>
+<li>Diagramas: layout lógico (Sección 2), topología de red (<a href="../entregable1/">Entregable 1</a>).</li>
+<li>Referencias: Uptime Institute Tier Standard, AWS Well-Architected Framework, informes de conformidad AWS (ISO 27001, SOC).</li>
+</ul>
+<blockquote>
+<p>📎 Pendiente: captura de la calculadora de precios AWS con el costo mensual estimado del diseño.</p>
+</blockquote>
+<h2 id="3-rubrica-de-evaluacion">3. Rúbrica de Evaluación</h2>
+<table>
+<thead>
+<tr>
+<th>Criterio oficial</th>
+<th>Dónde se evidencia</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Definición de Arquitectura (Tier I–IV)</td>
+<td>Sección 1 (análisis comparativo justificado con Uptime Institute)</td>
+</tr>
+<tr>
+<td>Diseño de Layout Físico</td>
+<td>Sección 2 (layout lógico propio + layout físico heredado certificado)</td>
+</tr>
+<tr>
+<td>Dimensionamiento de Capacidad</td>
+<td>Sección 3 (cálculos CPU/RAM/almacenamiento + proyecciones)</td>
+</tr>
+<tr>
+<td>Incorporación de Virtualización/Cloud Híbrido</td>
+<td>Sección 4 (Nitro/AMI + matriz IaaS/SaaS con beneficios y riesgos)</td>
+</tr>
+<tr>
+<td>Cumplimiento de Estándares</td>
+<td>Secciones 1 y Anexos (Uptime, ISO 27001, Well-Architected)</td>
+</tr>
+<tr>
+<td>Calidad Documental y Ética</td>
+<td>Estructura completa; decisiones proporcionales al presupuesto de la academia</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.expand", "toc.integrate"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>

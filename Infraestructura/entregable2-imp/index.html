@@ -1,0 +1,1542 @@
+<!DOCTYPE html><html lang="es" class="no-js"><head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Documentación oficial de Yana — Copiloto de Aprendizaje y Enseñanza (evaluación de perfil de egreso UPeU)">
+      
+      
+        <meta name="author" content="Romel Gutierrez">
+      
+      
+      
+        <link rel="prev" href="../entregable1-imp/">
+      
+      
+        <link rel="next" href="../entregable3-imp/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>CE0322-CE0324 - Entregable 2: Implementación, Monitoreo y Ética de Seguridad - Documentación Yana</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <link href="../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#ce0322-ce0324-entregable-2-implementacion-monitoreo-y-etica-de-seguridad" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href="../.." title="Documentación Yana" class="md-header__button md-logo" aria-label="Documentación Yana" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Documentación Yana
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              CE0322-CE0324 - Entregable 2: Implementación, Monitoreo y Ética de Seguridad
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="Cambiar a modo oscuro" type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo oscuro" for="__palette_1" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"></path></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="Cambiar a modo claro" type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo claro" for="__palette_0" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"></path></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Buscar">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando búsqueda
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Pestañas" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Inicio
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../entregable1/" class="md-tabs__link">
+          
+  
+  
+  CE03: Infraestructura
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../Gestion/entregable1/" class="md-tabs__link">
+          
+  
+  
+  CE01: Gestión
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../Software/entregable1/" class="md-tabs__link">
+          
+  
+  
+  CE02: Software
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--lifted md-nav--integrated" aria-label="Navegación" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Documentación Yana" class="md-nav__button md-logo" aria-label="Documentación Yana" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
+
+    </a>
+    Documentación Yana
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix="">
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked="">
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE03: Infraestructura
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    CE03: Infraestructura
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../entregable1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0311 - Entregable 1: Diseño de Red
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../entregable2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0321 - Entregable 2: Planificación de Seguridad
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../entregable3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0331 - Entregable 3: Diseño de Centro de Datos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../entregable1-imp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0312-CE0313 - Entregable 1: Implementación y Testing de Red
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0322-CE0324 - Entregable 2: Implementación, Monitoreo y Ética de Seguridad
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0322-CE0324 - Entregable 2: Implementación, Monitoreo y Ética de Seguridad
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#1-descripcion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Descripción
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-plantilla-del-producto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Plantilla del Producto
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Plantilla del Producto">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#portada" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Portada
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#resumen-ejecutivo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resumen Ejecutivo
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#seccion-1-implementacion-de-controles-tecnicos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sección 1: Implementación de Controles Técnicos
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Sección 1: Implementación de Controles Técnicos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-iam-y-minimo-privilegio-mitiga-r2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 IAM y mínimo privilegio (mitiga R2)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-endurecimiento-del-servidor-mitiga-r3-r5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 Endurecimiento del servidor (mitiga R3, R5)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13-cifrado-mitiga-r1-r4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3 Cifrado (mitiga R1, R4)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#14-backups-mitiga-r5-r10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4 Backups (mitiga R5, R10)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#seccion-2-gestion-de-parches-y-planes-de-continuidad" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sección 2: Gestión de Parches y Planes de Continuidad
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#seccion-3-monitoreo-y-mejora-ce0323" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sección 3: Monitoreo y Mejora (CE0323)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#seccion-4-etica-acm-ce0324" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sección 4: Ética ACM (CE0324)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#anexos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Anexos
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-rubrica-de-evaluacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Rúbrica de Evaluación
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../entregable3-imp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0332-CE0333 - Entregable 3: Implementación y Control de Centro de Datos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3">
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE01: Gestión
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    CE01: Gestión
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Gestion/entregable1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0111-CE0115 - Entregable 1: Diagnóstico Organizacional y Alineamiento Estratégico
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Gestion/entregable2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0113 - Entregable 2: Business Case del Proyecto
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Gestion/entregable3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0121-CE0125 - Entregable 3: Plan de Gestión del Proyecto
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Gestion/entregable4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0131-CE0135 - Entregable 4: Modelado de Procesos AS-IS / TO-BE
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Gestion/entregable5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0141-CE0145 - Entregable 5: Propuesta de Solución TIC Integrada
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4">
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE02: Software
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    CE02: Software
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Software/entregable1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE021 - Entregable 1: Requerimientos y Diseño del Sistema
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Software/entregable2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE022 - Entregable 2: Plataforma de Datos del Sistema
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Software/entregable3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE023 - Entregable 3: Sistema de Software Funcional Integrado
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Software/entregable4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE024 - Entregable 4: Calidad, Operación y Evolución del Sistema
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Software/entregable5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0217 - Entregable 5: Presentación, Video pitch y Sustentación Final
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="ce0322-ce0324-entregable-2-implementacion-monitoreo-y-etica-de-seguridad">CE0322-CE0324 - Entregable 2: Implementación, Monitoreo y Ética de Seguridad</h1>
+<h2 id="1-descripcion">1. Descripción</h2>
+<p>Este entregable implementa los controles planificados en <a href="../entregable2/">CE0321</a> sobre la infraestructura de <strong>Yana</strong>: controles técnicos (IAM, cifrado, firewall, backups) con principio de mínimo privilegio, gestión de parches y plan de continuidad (CE0322); KPIs de seguridad, registro/auditoría y evaluación de vulnerabilidades con mejora continua (CE0323); y el análisis ético según el Código de Ética de la ACM, con énfasis en la protección de datos de menores (CE0324).</p>
+<h2 id="2-plantilla-del-producto">2. Plantilla del Producto</h2>
+<h3 id="portada">Portada</h3>
+<ul>
+<li><strong>Título del Proyecto:</strong> Yana — Copiloto de Aprendizaje y Enseñanza</li>
+<li><strong>Línea de Evaluación:</strong> CE03: Infraestructura Tecnológica</li>
+<li><strong>Entregable:</strong> Entregable 2 (implementación): Implementación, Monitoreo y Ética de Seguridad</li>
+<li><strong>Responsable:</strong> Romel Gutierrez</li>
+<li><strong>Semestre:</strong> 2026-II</li>
+<li><strong>Fecha:</strong> Octubre 2026</li>
+</ul>
+<h3 id="resumen-ejecutivo">Resumen Ejecutivo</h3>
+<p>Los controles se implementaron priorizando los riesgos críticos y altos de la matriz ISO 27005 (R1 fuga de datos, R2 cuenta AWS, R3 acceso SSH): MFA y usuario IAM de mínimo privilegio para operar AWS; SSH endurecido (solo clave pública, IP restringida, fail2ban); TLS 1.2+ con renovación automática de certificados; cifrado en reposo en EBS y Supabase; RLS auditada en el 100 % de las tablas; parches de seguridad automáticos; y respaldos diarios en dos planos (snapshot de la instancia y backup/export de la base de datos) con prueba de restauración.</p>
+<p>El monitoreo se consolidó en KPIs medibles revisados mensualmente, y la evaluación de vulnerabilidades combina escaneo externo (nmap), Advisors de Supabase y npm audit. El análisis ético ACM concluye que el tratamiento de datos de menores es proporcional, minimizado y transparente para las familias.</p>
+<h3 id="seccion-1-implementacion-de-controles-tecnicos">Sección 1: Implementación de Controles Técnicos</h3>
+<h4 id="11-iam-y-minimo-privilegio-mitiga-r2">1.1 IAM y mínimo privilegio (mitiga R2)</h4>
+<ul>
+<li>Cuenta root de AWS: MFA activado, sin access keys, solo para facturación.</li>
+<li>Usuario IAM <code>yana-admin</code> con política restringida a EC2/VPC/CloudWatch del proyecto; MFA obligatorio.</li>
+<li>La instancia EC2 usa un <strong>IAM Role</strong> (no credenciales embebidas) para escribir métricas/logs en CloudWatch.</li>
+<li>En la aplicación: la clave <code>service_role</code> de Supabase solo existe en el servidor; el navegador opera con clave <code>anon</code> sujeta a RLS (mínimo privilegio hasta la fila).</li>
+</ul>
+<h4 id="12-endurecimiento-del-servidor-mitiga-r3-r5">1.2 Endurecimiento del servidor (mitiga R3, R5)</h4>
+<div class="highlight"><pre><span></span><code><span class="c1"># SSH: solo clave pública, sin root, IP restringida (SG) + fail2ban</span>
+sudo<span class="w"> </span>sed<span class="w"> </span>-i<span class="w"> </span><span class="s1">'s/#PasswordAuthentication yes/PasswordAuthentication no/'</span><span class="w"> </span>/etc/ssh/sshd_config
+sudo<span class="w"> </span>sed<span class="w"> </span>-i<span class="w"> </span><span class="s1">'s/#PermitRootLogin prohibit-password/PermitRootLogin no/'</span><span class="w"> </span>/etc/ssh/sshd_config
+sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>-y<span class="w"> </span>fail2ban<span class="w"> </span>ufw
+
+<span class="c1"># UFW como firewall de host (redundante al Security Group: defensa en profundidad)</span>
+sudo<span class="w"> </span>ufw<span class="w"> </span>default<span class="w"> </span>deny<span class="w"> </span>incoming<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>sudo<span class="w"> </span>ufw<span class="w"> </span>allow<span class="w"> </span><span class="m">22</span>,80,443/tcp<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>sudo<span class="w"> </span>ufw<span class="w"> </span><span class="nb">enable</span>
+</code></pre></div>
+<h4 id="13-cifrado-mitiga-r1-r4">1.3 Cifrado (mitiga R1, R4)</h4>
+<table>
+<thead>
+<tr>
+<th>Ámbito</th>
+<th>Control implementado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tránsito usuarios↔app</td>
+<td>TLS 1.2+ (Let's Encrypt + certbot con renovación automática); HSTS en Nginx</td>
+</tr>
+<tr>
+<td>Tránsito app↔SaaS</td>
+<td>TLS hacia Supabase y Gemini (verificación de certificados por defecto)</td>
+</tr>
+<tr>
+<td>Reposo (cómputo)</td>
+<td>Volumen EBS cifrado AES-256 (KMS)</td>
+</tr>
+<tr>
+<td>Reposo (datos)</td>
+<td>Cifrado at-rest gestionado por Supabase</td>
+</tr>
+<tr>
+<td>Sesiones</td>
+<td>Cookies httpOnly/secure gestionadas por <code>@supabase/ssr</code></td>
+</tr>
+</tbody>
+</table>
+<h4 id="14-backups-mitiga-r5-r10">1.4 Backups (mitiga R5, R10)</h4>
+<ul>
+<li>Snapshots EBS diarios vía Data Lifecycle Manager (retención 7 días) + AMI dorada semanal.</li>
+<li>Backups automáticos de Supabase + export lógico semanal (<code>pg_dump</code>) copiado a S3.</li>
+<li><strong>Prueba de restauración trimestral documentada</strong> (restaurar snapshot en instancia temporal y levantar la app).</li>
+</ul>
+<h3 id="seccion-2-gestion-de-parches-y-planes-de-continuidad">Sección 2: Gestión de Parches y Planes de Continuidad</h3>
+<p><strong>Parches:</strong></p>
+<div class="highlight"><pre><span></span><code>sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>-y<span class="w"> </span>unattended-upgrades
+sudo<span class="w"> </span>dpkg-reconfigure<span class="w"> </span>-plow<span class="w"> </span>unattended-upgrades<span class="w">   </span><span class="c1"># seguridad: automático diario</span>
+</code></pre></div>
+<ul>
+<li>SO: actualizaciones de seguridad automáticas; ventana mensual para el resto.</li>
+<li>Aplicación: dependencias revisadas con <code>npm audit</code> en cada build del pipeline CI/CD.</li>
+<li>Servicios gestionados: parchado por el proveedor (responsabilidad compartida).</li>
+</ul>
+<p><strong>Plan de continuidad (BCP/DRP):</strong></p>
+<table>
+<thead>
+<tr>
+<th>Escenario</th>
+<th>RTO</th>
+<th>RPO</th>
+<th>Procedimiento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Caída del proceso Node</td>
+<td>&lt; 5 min</td>
+<td>0</td>
+<td>systemd reinicia automáticamente; alerta CloudWatch</td>
+</tr>
+<tr>
+<td>Falla de la instancia EC2</td>
+<td>&lt; 30 min</td>
+<td>0 datos (BD externa)</td>
+<td>Lanzar AMI dorada, re-asociar IP elástica</td>
+</tr>
+<tr>
+<td>Corrupción del volumen</td>
+<td>&lt; 1 h</td>
+<td>24 h (config) / 0 (datos de negocio)</td>
+<td>Restaurar último snapshot</td>
+</tr>
+<tr>
+<td>Incidente en Supabase</td>
+<td>según proveedor</td>
+<td>24 h (export propio)</td>
+<td>Activar comunicación a usuarios; restaurar export si es catastrófico</td>
+</tr>
+<tr>
+<td>Compromiso de seguridad</td>
+<td>contención &lt; 2 h</td>
+<td>—</td>
+<td>Aislar (SG deny-all), rotar secretos, análisis forense con Flow Logs/CloudTrail, notificar a dirección</td>
+</tr>
+</tbody>
+</table>
+<h3 id="seccion-3-monitoreo-y-mejora-ce0323">Sección 3: Monitoreo y Mejora (CE0323)</h3>
+<p><strong>KPIs de seguridad (revisión mensual):</strong></p>
+<table>
+<thead>
+<tr>
+<th>KPI</th>
+<th>Meta</th>
+<th>Fuente</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Disponibilidad mensual del servicio</td>
+<td>≥ 99.5 %</td>
+<td>UptimeRobot</td>
+</tr>
+<tr>
+<td>Parches de seguridad pendientes (SO)</td>
+<td>0 críticos &gt; 7 días</td>
+<td>unattended-upgrades / apt</td>
+</tr>
+<tr>
+<td>Intentos SSH bloqueados</td>
+<td>Registrado y en tendencia</td>
+<td>fail2ban / auth.log</td>
+</tr>
+<tr>
+<td>Hallazgos críticos de Advisors (BD)</td>
+<td>0</td>
+<td>Supabase Advisors</td>
+</tr>
+<tr>
+<td>Vulnerabilidades altas en dependencias</td>
+<td>0 en producción</td>
+<td><code>npm audit</code> en CI</td>
+</tr>
+<tr>
+<td>Backups exitosos</td>
+<td>30/30 días</td>
+<td>DLM + Supabase</td>
+</tr>
+<tr>
+<td>Prueba de restauración</td>
+<td>1/trimestre exitosa</td>
+<td>Bitácora</td>
+</tr>
+<tr>
+<td>Incidentes con datos personales</td>
+<td>0</td>
+<td>Registro de incidentes</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Registro y auditoría:</strong> CloudTrail (acciones en la cuenta AWS), VPC Flow Logs (tráfico), auth.log/fail2ban (accesos al host), logs de Supabase (Auth y Postgres), <code>ai_token_usage</code> (uso de IA). Retención mínima 90 días.</p>
+<p><strong>Evaluación de vulnerabilidades:</strong> escaneo externo <code>nmap</code> mensual (solo 80/443 visibles), Advisors de Supabase por iteración, <code>npm audit</code> por build. Cada hallazgo entra al registro con severidad, responsable y fecha de cierre — el ciclo de mejora continua (Plan-Do-Check-Act) queda evidenciado en la bitácora.</p>
+<h3 id="seccion-4-etica-acm-ce0324">Sección 4: Ética ACM (CE0324)</h3>
+<p>Análisis según el Código de Ética y Conducta Profesional de la ACM:</p>
+<table>
+<thead>
+<tr>
+<th>Principio ACM</th>
+<th>Aplicación en Yana</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.2 Evitar el daño</td>
+<td>Los datos de rendimiento de menores solo son visibles para su docente, su tutor legal y la dirección; las alertas de rendimiento buscan intervención temprana, no estigmatización</td>
+</tr>
+<tr>
+<td>1.6 Respetar la privacidad</td>
+<td>Minimización de datos (solo lo necesario para operar); RLS al 100 %; sin venta ni cesión de datos; los materiales enviados a Gemini son contenido educativo, no datos personales de alumnos</td>
+</tr>
+<tr>
+<td>1.7 Respetar la confidencialidad</td>
+<td>Secretos gestionados (Sección 1.1); acceso administrativo restringido y auditado</td>
+</tr>
+<tr>
+<td>2.5 Evaluación exhaustiva de riesgos</td>
+<td>Matriz ISO 27005 (CE0321) mantenida por semestre</td>
+</tr>
+<tr>
+<td>2.9 Sistemas robustos y seguros</td>
+<td>Defensa en profundidad: SG + NACL + UFW + TLS + RLS + backups probados</td>
+</tr>
+<tr>
+<td>3.1 El bien público como prioridad</td>
+<td>La plataforma reduce brechas: los padres sin tiempo de acercarse a la academia acceden a la misma información</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Cumplimiento normativo (Perú):</strong> Ley N.° 29733 de Protección de Datos Personales — la academia actúa como titular del banco de datos; consentimiento informado en la matrícula; derechos ARCO canalizados por el administrador. <strong>Impacto social y legal:</strong> el análisis concluye que el mayor riesgo ético es la exposición indebida de datos de menores; todos los controles críticos (R1) se orientan a ese riesgo.</p>
+<h3 id="anexos">Anexos</h3>
+<blockquote>
+<p>📎 Pendiente: capturas de MFA/IAM, configuración fail2ban/UFW, certificado TLS (SSL Labs A), política DLM, reporte nmap, bitácora con un ciclo completo de mejora, y formato de consentimiento informado usado en la matrícula.</p>
+</blockquote>
+<h2 id="3-rubrica-de-evaluacion">3. Rúbrica de Evaluación</h2>
+<table>
+<thead>
+<tr>
+<th>Criterio oficial</th>
+<th>Dónde se evidencia</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Implementación de Controles Técnicos (IAM, Cifrado)</td>
+<td>Sección 1 (IAM/MFA, TLS, EBS/at-rest, backups)</td>
+</tr>
+<tr>
+<td>Aplicación de Mínimo Privilegio</td>
+<td>Sección 1.1 (root→IAM→role→RLS, en todas las capas)</td>
+</tr>
+<tr>
+<td>Gestión de Parches y Actualizaciones</td>
+<td>Sección 2 (unattended-upgrades + npm audit en CI)</td>
+</tr>
+<tr>
+<td>Implementación de Planes de Continuidad</td>
+<td>Sección 2 (tabla RTO/RPO por escenario)</td>
+</tr>
+<tr>
+<td>Definición de KPIs de Seguridad</td>
+<td>Sección 3 (8 KPIs cuantitativos con meta y fuente)</td>
+</tr>
+<tr>
+<td>Implementación de Registro y Auditoría</td>
+<td>Sección 3 (CloudTrail, Flow Logs, auth.log, Supabase)</td>
+</tr>
+<tr>
+<td>Evaluación de Vulnerabilidades y Mejoras</td>
+<td>Sección 3 (nmap + Advisors + npm audit, ciclo PDCA)</td>
+</tr>
+<tr>
+<td>Integración Ética ACM</td>
+<td>Sección 4 (principios ACM + Ley 29733 + impacto social)</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.expand", "toc.integrate"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>

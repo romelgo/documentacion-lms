@@ -1,0 +1,1705 @@
+<!DOCTYPE html><html lang="es" class="no-js"><head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Documentación oficial de Yana — Copiloto de Aprendizaje y Enseñanza (evaluación de perfil de egreso UPeU)">
+      
+      
+        <meta name="author" content="Romel Gutierrez">
+      
+      
+      
+        <link rel="prev" href="../entregable1/">
+      
+      
+        <link rel="next" href="../entregable3/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>CE022 - Entregable 2: Plataforma de Datos del Sistema - Documentación Yana</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <link href="../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#ce022-entregable-2-plataforma-de-datos-del-sistema" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href="../.." title="Documentación Yana" class="md-header__button md-logo" aria-label="Documentación Yana" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Documentación Yana
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              CE022 - Entregable 2: Plataforma de Datos del Sistema
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="Cambiar a modo oscuro" type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo oscuro" for="__palette_1" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"></path></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="Cambiar a modo claro" type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo claro" for="__palette_0" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"></path></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Buscar">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando búsqueda
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Pestañas" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Inicio
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../Infraestructura/entregable1/" class="md-tabs__link">
+          
+  
+  
+  CE03: Infraestructura
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../Gestion/entregable1/" class="md-tabs__link">
+          
+  
+  
+  CE01: Gestión
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../entregable1/" class="md-tabs__link">
+          
+  
+  
+  CE02: Software
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--lifted md-nav--integrated" aria-label="Navegación" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Documentación Yana" class="md-nav__button md-logo" aria-label="Documentación Yana" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
+
+    </a>
+    Documentación Yana
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix="">
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2">
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE03: Infraestructura
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    CE03: Infraestructura
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Infraestructura/entregable1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0311 - Entregable 1: Diseño de Red
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Infraestructura/entregable2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0321 - Entregable 2: Planificación de Seguridad
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Infraestructura/entregable3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0331 - Entregable 3: Diseño de Centro de Datos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Infraestructura/entregable1-imp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0312-CE0313 - Entregable 1: Implementación y Testing de Red
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Infraestructura/entregable2-imp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0322-CE0324 - Entregable 2: Implementación, Monitoreo y Ética de Seguridad
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Infraestructura/entregable3-imp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0332-CE0333 - Entregable 3: Implementación y Control de Centro de Datos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3">
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE01: Gestión
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    CE01: Gestión
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Gestion/entregable1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0111-CE0115 - Entregable 1: Diagnóstico Organizacional y Alineamiento Estratégico
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Gestion/entregable2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0113 - Entregable 2: Business Case del Proyecto
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Gestion/entregable3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0121-CE0125 - Entregable 3: Plan de Gestión del Proyecto
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Gestion/entregable4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0131-CE0135 - Entregable 4: Modelado de Procesos AS-IS / TO-BE
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Gestion/entregable5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0141-CE0145 - Entregable 5: Propuesta de Solución TIC Integrada
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked="">
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE02: Software
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    CE02: Software
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../entregable1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE021 - Entregable 1: Requerimientos y Diseño del Sistema
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE022 - Entregable 2: Plataforma de Datos del Sistema
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE022 - Entregable 2: Plataforma de Datos del Sistema
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#1-descripcion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Descripción
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-plantilla-del-producto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Plantilla del Producto
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Plantilla del Producto">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#portada" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Portada
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#resumen-ejecutivo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resumen Ejecutivo
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#seccion-1-modelo-de-datos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sección 1: Modelo de Datos
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Sección 1: Modelo de Datos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-dominios-del-modelo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 Dominios del modelo
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-diagrama-entidad-relacion-nucleo-academico" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 Diagrama entidad-relación — núcleo académico
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13-diagrama-entidad-relacion-finanzas-e-ia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3 Diagrama entidad-relación — finanzas e IA
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#14-diccionario-de-datos-tablas-nucleo-extracto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4 Diccionario de datos (tablas núcleo — extracto)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#seccion-2-implementacion-de-base-de-datos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sección 2: Implementación de Base de Datos
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#seccion-3-consultas-y-programacion-en-base-de-datos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sección 3: Consultas y Programación en Base de Datos
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#seccion-4-seguridad-y-administracion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sección 4: Seguridad y Administración
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#anexos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Anexos
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-rubrica-de-evaluacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Rúbrica de Evaluación
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../entregable3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE023 - Entregable 3: Sistema de Software Funcional Integrado
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../entregable4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE024 - Entregable 4: Calidad, Operación y Evolución del Sistema
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../entregable5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0217 - Entregable 5: Presentación, Video pitch y Sustentación Final
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="ce022-entregable-2-plataforma-de-datos-del-sistema">CE022 - Entregable 2: Plataforma de Datos del Sistema</h1>
+<h2 id="1-descripcion">1. Descripción</h2>
+<p>Este entregable documenta la plataforma de datos que sostiene a <strong>Yana</strong>: el modelo relacional implementado en PostgreSQL (Supabase), su diccionario de datos, los scripts DDL de las migraciones, la lógica programada en base de datos (funciones, triggers y políticas RLS) y la estrategia de seguridad, respaldo y administración. La base de datos en producción contiene <strong>33 tablas</strong> en el esquema <code>public</code>, todas con Row Level Security habilitado.</p>
+<h2 id="2-plantilla-del-producto">2. Plantilla del Producto</h2>
+<h3 id="portada">Portada</h3>
+<ul>
+<li><strong>Título del Proyecto:</strong> Yana — Copiloto de Aprendizaje y Enseñanza</li>
+<li><strong>Línea de Evaluación:</strong> CE02: Ingeniería de Software</li>
+<li><strong>Entregable:</strong> Entregable 2: Plataforma de Datos del Sistema</li>
+<li><strong>Responsable:</strong> Romel Gutierrez</li>
+<li><strong>Semestre:</strong> 2026-I</li>
+<li><strong>Fecha:</strong> Julio 2026</li>
+</ul>
+<h3 id="resumen-ejecutivo">Resumen Ejecutivo</h3>
+<p>Los datos son el activo central de Yana: sostienen la operación académica (matrículas, cursos, sesiones, asistencia, notas), la economía de la academia (pensiones, tarifas, gastos, morosidad), la capa de IA (cuadernos, fuentes, artefactos generados, consumo de tokens) y la gamificación (XP, rutas, insignias).</p>
+<p>El modelo se implementó en PostgreSQL gestionado por Supabase, con integridad referencial completa (claves foráneas hacia <code>profiles</code> y <code>auth.users</code>), restricciones <code>CHECK</code> que codifican las reglas de negocio (estados de matrícula, pensión y asistencia; tipos de fuente IA) y <strong>RLS activo en el 100 % de las tablas</strong>, de modo que la autorización vive en el dato y no depende solo de la aplicación. Las migraciones se versionan como scripts SQL en el repositorio y se aplican vía el MCP de Supabase.</p>
+<h3 id="seccion-1-modelo-de-datos">Sección 1: Modelo de Datos</h3>
+<h4 id="11-dominios-del-modelo">1.1 Dominios del modelo</h4>
+<table>
+<thead>
+<tr>
+<th>Dominio</th>
+<th>Tablas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Identidad y roles</td>
+<td><code>profiles</code> (rol enum: alumno/docente/padre/admin/owner), <code>relacion_padre_alumno</code></td>
+</tr>
+<tr>
+<td>Configuración académica</td>
+<td><code>periodos</code>, <code>niveles</code>, <code>grados</code>, <code>cursos_academicos</code>, <code>vacantes_nivel</code></td>
+</tr>
+<tr>
+<td>Matrícula</td>
+<td><code>matriculas</code>, <code>inscripciones</code></td>
+</tr>
+<tr>
+<td>Contenido del curso</td>
+<td><code>unidades_curso</code>, <code>sesiones_curso</code>, <code>material_sesion_pasos</code>, <code>recursos_sesion</code>, <code>plantillas_silabo</code></td>
+</tr>
+<tr>
+<td>Evaluación y seguimiento</td>
+<td><code>tareas_sesion</code>, <code>entregas_tarea</code>, <code>evaluaciones_sesion</code>, <code>progreso_sesiones</code>, <code>asistencias</code>, <code>alertas_rendimiento</code></td>
+</tr>
+<tr>
+<td>Centro de estudio IA</td>
+<td><code>ai_notebooks</code>, <code>ai_notebook_sources</code>, <code>ai_notebook_cards</code>, <code>ai_token_usage</code></td>
+</tr>
+<tr>
+<td>Gamificación</td>
+<td><code>badges</code>, <code>learning_paths</code>, <code>path_nodes</code>, <code>challenges</code></td>
+</tr>
+<tr>
+<td>Finanzas</td>
+<td><code>tarifas_pension</code>, <code>pagos_pension</code>, <code>gastos_academia</code></td>
+</tr>
+<tr>
+<td>Comunicación</td>
+<td><code>comunicados</code>, <code>docente_calendar_events</code></td>
+</tr>
+</tbody>
+</table>
+<h4 id="12-diagrama-entidad-relacion-nucleo-academico">1.2 Diagrama entidad-relación — núcleo académico</h4>
+<pre class="mermaid"><code>erDiagram
+  PROFILES ||--o{ MATRICULAS : "alumno"
+  PROFILES ||--o{ CURSOS_ACADEMICOS : "docente"
+  PROFILES ||--o{ RELACION_PADRE_ALUMNO : "padre / alumno"
+  PERIODOS ||--o{ MATRICULAS : ""
+  PERIODOS ||--o{ CURSOS_ACADEMICOS : ""
+  NIVELES ||--o{ GRADOS : ""
+  NIVELES ||--o{ CURSOS_ACADEMICOS : ""
+  GRADOS ||--o{ MATRICULAS : ""
+  MATRICULAS ||--o{ INSCRIPCIONES : ""
+  CURSOS_ACADEMICOS ||--o{ INSCRIPCIONES : ""
+  CURSOS_ACADEMICOS ||--o{ UNIDADES_CURSO : ""
+  UNIDADES_CURSO ||--o{ SESIONES_CURSO : ""
+  SESIONES_CURSO ||--o{ MATERIAL_SESION_PASOS : ""
+  SESIONES_CURSO ||--o{ RECURSOS_SESION : ""
+  SESIONES_CURSO ||--o{ TAREAS_SESION : ""
+  SESIONES_CURSO ||--o{ EVALUACIONES_SESION : ""
+  INSCRIPCIONES ||--o{ PROGRESO_SESIONES : ""
+  INSCRIPCIONES ||--o{ ASISTENCIAS : ""
+  INSCRIPCIONES ||--o{ ENTREGAS_TAREA : ""
+  TAREAS_SESION ||--o{ ENTREGAS_TAREA : ""
+
+  MATRICULAS {
+    uuid id PK
+    uuid alumno_id FK
+    text estado "pendiente|activa|retirada|completada"
+  }
+  INSCRIPCIONES {
+    uuid id PK
+    text estado "inscrito|aprobado|desaprobado|retirado"
+    numeric nota_final
+  }
+  ASISTENCIAS {
+    uuid id PK
+    date fecha
+    text estado "presente|tardanza|falta|justificada"
+  }</code></pre>
+<h4 id="13-diagrama-entidad-relacion-finanzas-e-ia">1.3 Diagrama entidad-relación — finanzas e IA</h4>
+<pre class="mermaid"><code>erDiagram
+  PROFILES ||--o{ PAGOS_PENSION : "alumno"
+  PERIODOS ||--o{ PAGOS_PENSION : ""
+  PERIODOS ||--o{ TARIFAS_PENSION : ""
+  NIVELES ||--o{ TARIFAS_PENSION : ""
+  PERIODOS ||--o{ GASTOS_ACADEMIA : ""
+  PROFILES ||--o{ AI_TOKEN_USAGE : "usuario"
+  AI_NOTEBOOKS ||--o{ AI_NOTEBOOK_SOURCES : ""
+  AI_NOTEBOOKS ||--o{ AI_NOTEBOOK_CARDS : ""
+  LEARNING_PATHS ||--o{ PATH_NODES : ""
+  PATH_NODES ||--o{ CHALLENGES : ""
+
+  PAGOS_PENSION {
+    uuid id PK
+    text concepto
+    numeric monto
+    date fecha_vencimiento
+    text estado "pendiente|pagado|vencido|anulado"
+  }
+  TARIFAS_PENSION {
+    numeric monto "CHECK mayor a 0"
+    int dia_vencimiento "CHECK 1..28"
+  }
+  AI_TOKEN_USAGE {
+    text modelo
+    text funcion
+    int tokens_entrada
+    int tokens_salida
+    numeric costo_usd
+  }
+  AI_NOTEBOOK_SOURCES {
+    text type "file|text|web|youtube"
+    text status "uploading|ready|error"
+    text gemini_file_uri
+  }</code></pre>
+<h4 id="14-diccionario-de-datos-tablas-nucleo-extracto">1.4 Diccionario de datos (tablas núcleo — extracto)</h4>
+<p><strong><code>profiles</code></strong> — extiende <code>auth.users</code> con el perfil de la plataforma.</p>
+<table>
+<thead>
+<tr>
+<th>Columna</th>
+<th>Tipo</th>
+<th>Restricción</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>id</td>
+<td>uuid</td>
+<td>PK, FK → auth.users</td>
+<td>Identidad Supabase Auth</td>
+</tr>
+<tr>
+<td>role</td>
+<td>user_role</td>
+<td>enum, default 'alumno'</td>
+<td>alumno · docente · padre · admin · owner</td>
+</tr>
+<tr>
+<td>full_name, dni, birth_date, phone</td>
+<td>text/date</td>
+<td></td>
+<td>Datos personales (DNI documentado)</td>
+</tr>
+<tr>
+<td>username</td>
+<td>text</td>
+<td>UNIQUE</td>
+<td>Alias generado <code>nombre.apellido</code></td>
+</tr>
+<tr>
+<td>xp, coins, streak_days, level</td>
+<td>int/text</td>
+<td>defaults 0 / 'Novato'</td>
+<td>Capa de gamificación</td>
+</tr>
+<tr>
+<td>is_active</td>
+<td>bool</td>
+<td>default true</td>
+<td>Baja lógica</td>
+</tr>
+</tbody>
+</table>
+<p><strong><code>pagos_pension</code></strong> — cuota de pensión de un alumno.</p>
+<table>
+<thead>
+<tr>
+<th>Columna</th>
+<th>Tipo</th>
+<th>Restricción</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>alumno_id / periodo_id</td>
+<td>uuid</td>
+<td>FK profiles / periodos</td>
+<td>A quién y en qué período</td>
+</tr>
+<tr>
+<td>concepto, mes</td>
+<td>text, date</td>
+<td></td>
+<td>Ej. "Pensión Marzo 2026"</td>
+</tr>
+<tr>
+<td>monto</td>
+<td>numeric</td>
+<td></td>
+<td>Importe de la cuota</td>
+</tr>
+<tr>
+<td>estado</td>
+<td>text</td>
+<td>CHECK pendiente/pagado/vencido/anulado</td>
+<td>Ciclo de vida de la cuota</td>
+</tr>
+<tr>
+<td>metodo_pago, referencia_pago, comprobante_url</td>
+<td>text</td>
+<td>nullable</td>
+<td>Evidencia del pago</td>
+</tr>
+</tbody>
+</table>
+<p><strong><code>ai_token_usage</code></strong> — control de costos de IA (RF-O04).</p>
+<table>
+<thead>
+<tr>
+<th>Columna</th>
+<th>Tipo</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fecha, modelo, funcion</td>
+<td>date, text, text</td>
+<td>Qué función de IA consumió (chat, sílabo, quiz…)</td>
+</tr>
+<tr>
+<td>tokens_entrada / tokens_salida</td>
+<td>int</td>
+<td>Medición por llamada</td>
+</tr>
+<tr>
+<td>costo_usd</td>
+<td>numeric</td>
+<td>Costo calculado</td>
+</tr>
+<tr>
+<td>usuario_id</td>
+<td>uuid FK</td>
+<td>Atribución por usuario</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>El diccionario completo de las 33 tablas puede regenerarse desde la base con <code>supabase gen types</code> o consultando <code>information_schema</code>; este documento prioriza las tablas núcleo de cada dominio.</p>
+</blockquote>
+<h3 id="seccion-2-implementacion-de-base-de-datos">Sección 2: Implementación de Base de Datos</h3>
+<ul>
+<li><strong>Motor:</strong> PostgreSQL 15+ gestionado por Supabase (proyecto cloud).</li>
+<li><strong>Migraciones versionadas</strong> en el repositorio y aplicadas vía MCP <code>apply_migration</code>:<ul>
+<li><code>supabase_migration_asistencias.sql</code> — tabla <code>asistencias</code> con CHECK de estados, unicidad por inscripción/fecha y políticas RLS para docente/alumno/padre.</li>
+<li><code>supabase_migration_pensiones.sql</code> — <code>tarifas_pension</code>, <code>pagos_pension</code>, <code>gastos_academia</code>, <code>vacantes_nivel</code> con sus CHECK y RLS.</li>
+</ul>
+</li>
+<li><strong>Integridad referencial:</strong> todas las relaciones usan claves foráneas explícitas (ver diagramas ER); las tablas de IA referencian <code>auth.users</code> directamente para heredar el ciclo de vida de la cuenta.</li>
+<li><strong>Reglas de negocio en el esquema:</strong> <code>CHECK</code> de estados (matrículas, inscripciones, pensiones, asistencias, fuentes IA), <code>CHECK</code> de rangos (<code>dia_vencimiento BETWEEN 1 AND 28</code>, <code>monto &gt; 0</code>, <code>vacantes_totales &gt; 0</code>) y <code>UNIQUE</code> (username, nombre de nivel).</li>
+</ul>
+<p>Ejemplo representativo del DDL (extracto de <code>supabase_migration_pensiones.sql</code>):</p>
+<div class="highlight"><pre><span></span><code><span class="k">create</span><span class="w"> </span><span class="k">table</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="k">not</span><span class="w"> </span><span class="k">exists</span><span class="w"> </span><span class="k">public</span><span class="p">.</span><span class="n">pagos_pension</span><span class="w"> </span><span class="p">(</span>
+<span class="w">  </span><span class="n">id</span><span class="w"> </span><span class="n">uuid</span><span class="w"> </span><span class="k">primary</span><span class="w"> </span><span class="k">key</span><span class="w"> </span><span class="k">default</span><span class="w"> </span><span class="n">gen_random_uuid</span><span class="p">(),</span>
+<span class="w">  </span><span class="n">alumno_id</span><span class="w"> </span><span class="n">uuid</span><span class="w"> </span><span class="k">not</span><span class="w"> </span><span class="k">null</span><span class="w"> </span><span class="k">references</span><span class="w"> </span><span class="k">public</span><span class="p">.</span><span class="n">profiles</span><span class="p">(</span><span class="n">id</span><span class="p">),</span>
+<span class="w">  </span><span class="n">periodo_id</span><span class="w"> </span><span class="n">uuid</span><span class="w"> </span><span class="k">not</span><span class="w"> </span><span class="k">null</span><span class="w"> </span><span class="k">references</span><span class="w"> </span><span class="k">public</span><span class="p">.</span><span class="n">periodos</span><span class="p">(</span><span class="n">id</span><span class="p">),</span>
+<span class="w">  </span><span class="n">concepto</span><span class="w"> </span><span class="nb">text</span><span class="w"> </span><span class="k">not</span><span class="w"> </span><span class="k">null</span><span class="p">,</span>
+<span class="w">  </span><span class="n">monto</span><span class="w"> </span><span class="nb">numeric</span><span class="w"> </span><span class="k">not</span><span class="w"> </span><span class="k">null</span><span class="p">,</span>
+<span class="w">  </span><span class="n">fecha_vencimiento</span><span class="w"> </span><span class="nb">date</span><span class="p">,</span>
+<span class="w">  </span><span class="n">estado</span><span class="w"> </span><span class="nb">text</span><span class="w"> </span><span class="k">not</span><span class="w"> </span><span class="k">null</span><span class="w"> </span><span class="k">default</span><span class="w"> </span><span class="s1">'pendiente'</span>
+<span class="w">    </span><span class="k">check</span><span class="w"> </span><span class="p">(</span><span class="n">estado</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="p">(</span><span class="s1">'pendiente'</span><span class="p">,</span><span class="s1">'pagado'</span><span class="p">,</span><span class="s1">'vencido'</span><span class="p">,</span><span class="s1">'anulado'</span><span class="p">)),</span>
+<span class="w">  </span><span class="n">fecha_pago</span><span class="w"> </span><span class="n">timestamptz</span><span class="p">,</span>
+<span class="w">  </span><span class="n">metodo_pago</span><span class="w"> </span><span class="nb">text</span><span class="p">,</span>
+<span class="w">  </span><span class="n">referencia_pago</span><span class="w"> </span><span class="nb">text</span><span class="p">,</span>
+<span class="w">  </span><span class="n">comprobante_url</span><span class="w"> </span><span class="nb">text</span><span class="p">,</span>
+<span class="w">  </span><span class="n">created_at</span><span class="w"> </span><span class="n">timestamptz</span><span class="w"> </span><span class="k">not</span><span class="w"> </span><span class="k">null</span><span class="w"> </span><span class="k">default</span><span class="w"> </span><span class="n">now</span><span class="p">(),</span>
+<span class="w">  </span><span class="n">updated_at</span><span class="w"> </span><span class="n">timestamptz</span><span class="w"> </span><span class="k">not</span><span class="w"> </span><span class="k">null</span><span class="w"> </span><span class="k">default</span><span class="w"> </span><span class="n">now</span><span class="p">()</span>
+<span class="p">);</span>
+<span class="k">alter</span><span class="w"> </span><span class="k">table</span><span class="w"> </span><span class="k">public</span><span class="p">.</span><span class="n">pagos_pension</span><span class="w"> </span><span class="n">enable</span><span class="w"> </span><span class="k">row</span><span class="w"> </span><span class="k">level</span><span class="w"> </span><span class="k">security</span><span class="p">;</span>
+</code></pre></div>
+<h3 id="seccion-3-consultas-y-programacion-en-base-de-datos">Sección 3: Consultas y Programación en Base de Datos</h3>
+<p>Consultas representativas del negocio:</p>
+<p><strong>Reporte de morosidad (Dueño):</strong></p>
+<div class="highlight"><pre><span></span><code><span class="k">select</span><span class="w"> </span><span class="n">p</span><span class="p">.</span><span class="n">full_name</span><span class="p">,</span>
+<span class="w">       </span><span class="k">count</span><span class="p">(</span><span class="o">*</span><span class="p">)</span><span class="w">                  </span><span class="k">as</span><span class="w"> </span><span class="n">cuotas_vencidas</span><span class="p">,</span>
+<span class="w">       </span><span class="k">sum</span><span class="p">(</span><span class="n">pp</span><span class="p">.</span><span class="n">monto</span><span class="p">)</span><span class="w">             </span><span class="k">as</span><span class="w"> </span><span class="n">deuda_total</span><span class="p">,</span>
+<span class="w">       </span><span class="k">min</span><span class="p">(</span><span class="n">pp</span><span class="p">.</span><span class="n">fecha_vencimiento</span><span class="p">)</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="n">deuda_mas_antigua</span>
+<span class="k">from</span><span class="w"> </span><span class="k">public</span><span class="p">.</span><span class="n">pagos_pension</span><span class="w"> </span><span class="n">pp</span>
+<span class="k">join</span><span class="w"> </span><span class="k">public</span><span class="p">.</span><span class="n">profiles</span><span class="w"> </span><span class="n">p</span><span class="w"> </span><span class="k">on</span><span class="w"> </span><span class="n">p</span><span class="p">.</span><span class="n">id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">pp</span><span class="p">.</span><span class="n">alumno_id</span>
+<span class="k">where</span><span class="w"> </span><span class="n">pp</span><span class="p">.</span><span class="n">estado</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">'vencido'</span>
+<span class="k">group</span><span class="w"> </span><span class="k">by</span><span class="w"> </span><span class="n">p</span><span class="p">.</span><span class="n">id</span><span class="p">,</span><span class="w"> </span><span class="n">p</span><span class="p">.</span><span class="n">full_name</span>
+<span class="k">order</span><span class="w"> </span><span class="k">by</span><span class="w"> </span><span class="n">deuda_total</span><span class="w"> </span><span class="k">desc</span><span class="p">;</span>
+</code></pre></div>
+<p><strong>Ingresos vs. gastos del período (Dashboard financiero):</strong></p>
+<div class="highlight"><pre><span></span><code><span class="k">select</span>
+<span class="w">  </span><span class="p">(</span><span class="k">select</span><span class="w"> </span><span class="k">coalesce</span><span class="p">(</span><span class="k">sum</span><span class="p">(</span><span class="n">monto</span><span class="p">),</span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="k">from</span><span class="w"> </span><span class="k">public</span><span class="p">.</span><span class="n">pagos_pension</span>
+<span class="w">    </span><span class="k">where</span><span class="w"> </span><span class="n">estado</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">'pagado'</span><span class="w"> </span><span class="k">and</span><span class="w"> </span><span class="n">periodo_id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">:</span><span class="n">periodo</span><span class="p">)</span><span class="w">  </span><span class="k">as</span><span class="w"> </span><span class="n">ingresos</span><span class="p">,</span>
+<span class="w">  </span><span class="p">(</span><span class="k">select</span><span class="w"> </span><span class="k">coalesce</span><span class="p">(</span><span class="k">sum</span><span class="p">(</span><span class="n">monto</span><span class="p">),</span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="k">from</span><span class="w"> </span><span class="k">public</span><span class="p">.</span><span class="n">gastos_academia</span>
+<span class="w">    </span><span class="k">where</span><span class="w"> </span><span class="n">periodo_id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">:</span><span class="n">periodo</span><span class="p">)</span><span class="w">                        </span><span class="k">as</span><span class="w"> </span><span class="n">gastos</span><span class="p">;</span>
+</code></pre></div>
+<p><strong>Porcentaje de asistencia por alumno y curso (Panel del padre):</strong></p>
+<div class="highlight"><pre><span></span><code><span class="k">select</span><span class="w"> </span><span class="n">i</span><span class="p">.</span><span class="n">id</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="n">inscripcion</span><span class="p">,</span>
+<span class="w">       </span><span class="n">round</span><span class="p">(</span><span class="mi">100</span><span class="p">.</span><span class="mi">0</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="k">count</span><span class="p">(</span><span class="o">*</span><span class="p">)</span><span class="w"> </span><span class="n">filter</span><span class="w"> </span><span class="p">(</span><span class="k">where</span><span class="w"> </span><span class="n">a</span><span class="p">.</span><span class="n">estado</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">'presente'</span><span class="p">)</span>
+<span class="w">             </span><span class="o">/</span><span class="w"> </span><span class="k">nullif</span><span class="p">(</span><span class="k">count</span><span class="p">(</span><span class="o">*</span><span class="p">),</span><span class="mi">0</span><span class="p">),</span><span class="w"> </span><span class="mi">1</span><span class="p">)</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="n">pct_asistencia</span>
+<span class="k">from</span><span class="w"> </span><span class="k">public</span><span class="p">.</span><span class="n">asistencias</span><span class="w"> </span><span class="n">a</span>
+<span class="k">join</span><span class="w"> </span><span class="k">public</span><span class="p">.</span><span class="n">inscripciones</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="k">on</span><span class="w"> </span><span class="n">i</span><span class="p">.</span><span class="n">id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">a</span><span class="p">.</span><span class="n">inscripcion_id</span>
+<span class="k">group</span><span class="w"> </span><span class="k">by</span><span class="w"> </span><span class="n">i</span><span class="p">.</span><span class="n">id</span><span class="p">;</span>
+</code></pre></div>
+<p><strong>Lógica en base de datos:</strong></p>
+<ul>
+<li>Trigger <code>on_auth_user_created</code> → función <code>handle_new_user()</code> que crea el registro en <code>profiles</code> al registrarse un usuario en Supabase Auth (patrón estándar Supabase).</li>
+<li>Triggers <code>set_updated_at</code> sobre las tablas transaccionales (<code>matriculas</code>, <code>pagos_pension</code>, <code>asistencias</code>, …).</li>
+<li>Las <strong>políticas RLS</strong> son la principal lógica programada: cada tabla define quién lee/escribe según <code>auth.uid()</code> y el rol en <code>profiles</code> (ver Sección 4).</li>
+</ul>
+<blockquote>
+<p>📎 Pendiente: capturas de planes de ejecución (<code>explain analyze</code>) de las consultas de morosidad y asistencia, e índices agregados si el volumen lo requiere.</p>
+</blockquote>
+<h3 id="seccion-4-seguridad-y-administracion">Sección 4: Seguridad y Administración</h3>
+<p><strong>Modelo de autorización por capas:</strong></p>
+<ol>
+<li><strong>Supabase Auth</strong> emite el JWT; el middleware de Next.js protege las rutas por rol.</li>
+<li><strong>RLS en el 100 % de las tablas</strong> — patrones aplicados:</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Patrón</th>
+<th>Ejemplo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>El dueño del dato lo ve</td>
+<td><code>ai_notebooks</code>: <code>user_id = auth.uid()</code></td>
+</tr>
+<tr>
+<td>El alumno ve lo suyo</td>
+<td><code>asistencias</code> vía su <code>inscripcion → matricula → alumno_id</code></td>
+</tr>
+<tr>
+<td>El padre ve a sus hijos</td>
+<td>join contra <code>relacion_padre_alumno</code> con <code>activo = true</code></td>
+</tr>
+<tr>
+<td>El docente gestiona su curso</td>
+<td><code>cursos_academicos.docente_id = auth.uid()</code> en cascada a sesiones/asistencias</td>
+</tr>
+<tr>
+<td>Solo owner/admin</td>
+<td>tablas financieras (<code>gastos_academia</code>, <code>tarifas_pension</code>) y configuración académica</td>
+</tr>
+</tbody>
+</table>
+<ol>
+<li><strong>Clave <code>service_role</code> solo en el servidor</strong> (<code>SUPABASE_SERVICE_ROLE_KEY</code> en <code>.env.local</code>, nunca expuesta al cliente); el cliente usa la clave <code>anon</code> sujeta a RLS.</li>
+</ol>
+<p><strong>Respaldo y recuperación:</strong></p>
+<ul>
+<li>Backups automáticos diarios de Supabase (retención según plan) + exportes lógicos (<code>pg_dump</code>) antes de cada migración mayor.</li>
+<li>Los scripts de migración en el repositorio permiten reconstruir el esquema desde cero (infraestructura como código de datos).</li>
+</ul>
+<p><strong>Monitoreo y auditoría:</strong></p>
+<ul>
+<li>Logs y Advisors de Supabase (seguridad y rendimiento) revisados en cada iteración.</li>
+<li><code>ai_token_usage</code> audita el consumo de IA; el módulo Admin contempla <code>audit-logs</code> para trazabilidad de movimientos.</li>
+</ul>
+<h3 id="anexos">Anexos</h3>
+<ul>
+<li>Scripts completos: <code>supabase_migration_asistencias.sql</code>, <code>supabase_migration_pensiones.sql</code> (raíz del repositorio).</li>
+<li>Esquema vivo consultable vía MCP de Supabase (<code>list_tables</code>) o Supabase Studio.</li>
+</ul>
+<blockquote>
+<p>📎 Pendiente: capturas de Supabase Studio (tablas, políticas RLS, backups) y resultado de <code>get_advisors</code> sin hallazgos críticos.</p>
+</blockquote>
+<h2 id="3-rubrica-de-evaluacion">3. Rúbrica de Evaluación</h2>
+<table>
+<thead>
+<tr>
+<th>Criterio oficial</th>
+<th>Dónde se evidencia en este documento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Modelado de datos</td>
+<td>Sección 1 (dominios, ER, diccionario)</td>
+</tr>
+<tr>
+<td>Integridad y consistencia de datos</td>
+<td>Sección 2 (FK, CHECK, UNIQUE, triggers updated_at)</td>
+</tr>
+<tr>
+<td>Implementación y consultas SQL</td>
+<td>Sección 2 (DDL) y Sección 3 (consultas de negocio)</td>
+</tr>
+<tr>
+<td>Programación de base de datos</td>
+<td>Sección 3 (triggers, funciones, RLS como lógica)</td>
+</tr>
+<tr>
+<td>Seguridad y administración</td>
+<td>Sección 4 (RLS por rol, claves, backups, monitoreo)</td>
+</tr>
+<tr>
+<td>Rendimiento y optimización</td>
+<td>Sección 3 (planes de ejecución — anexo pendiente)</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.expand", "toc.integrate"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>

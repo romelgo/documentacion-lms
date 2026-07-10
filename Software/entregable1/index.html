@@ -1,0 +1,1984 @@
+<!DOCTYPE html><html lang="es" class="no-js"><head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Documentación oficial de Yana — Copiloto de Aprendizaje y Enseñanza (evaluación de perfil de egreso UPeU)">
+      
+      
+        <meta name="author" content="Romel Gutierrez">
+      
+      
+      
+        <link rel="prev" href="../../Gestion/entregable5/">
+      
+      
+        <link rel="next" href="../entregable2/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>CE021 - Entregable 1: Requerimientos y Diseño del Sistema - Documentación Yana</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <link href="../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#ce021-entregable-1-requerimientos-y-diseno-del-sistema" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href="../.." title="Documentación Yana" class="md-header__button md-logo" aria-label="Documentación Yana" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Documentación Yana
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              CE021 - Entregable 1: Requerimientos y Diseño del Sistema
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="Cambiar a modo oscuro" type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo oscuro" for="__palette_1" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"></path></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="Cambiar a modo claro" type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo claro" for="__palette_0" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"></path></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Buscar">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando búsqueda
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Pestañas" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Inicio
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../Infraestructura/entregable1/" class="md-tabs__link">
+          
+  
+  
+  CE03: Infraestructura
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../Gestion/entregable1/" class="md-tabs__link">
+          
+  
+  
+  CE01: Gestión
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="./" class="md-tabs__link">
+          
+  
+  
+  CE02: Software
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--lifted md-nav--integrated" aria-label="Navegación" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Documentación Yana" class="md-nav__button md-logo" aria-label="Documentación Yana" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
+
+    </a>
+    Documentación Yana
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix="">
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2">
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE03: Infraestructura
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    CE03: Infraestructura
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Infraestructura/entregable1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0311 - Entregable 1: Diseño de Red
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Infraestructura/entregable2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0321 - Entregable 2: Planificación de Seguridad
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Infraestructura/entregable3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0331 - Entregable 3: Diseño de Centro de Datos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Infraestructura/entregable1-imp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0312-CE0313 - Entregable 1: Implementación y Testing de Red
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Infraestructura/entregable2-imp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0322-CE0324 - Entregable 2: Implementación, Monitoreo y Ética de Seguridad
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Infraestructura/entregable3-imp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0332-CE0333 - Entregable 3: Implementación y Control de Centro de Datos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3">
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE01: Gestión
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    CE01: Gestión
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Gestion/entregable1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0111-CE0115 - Entregable 1: Diagnóstico Organizacional y Alineamiento Estratégico
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Gestion/entregable2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0113 - Entregable 2: Business Case del Proyecto
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Gestion/entregable3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0121-CE0125 - Entregable 3: Plan de Gestión del Proyecto
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Gestion/entregable4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0131-CE0135 - Entregable 4: Modelado de Procesos AS-IS / TO-BE
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Gestion/entregable5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0141-CE0145 - Entregable 5: Propuesta de Solución TIC Integrada
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked="">
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE02: Software
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    CE02: Software
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE021 - Entregable 1: Requerimientos y Diseño del Sistema
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE021 - Entregable 1: Requerimientos y Diseño del Sistema
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#1-descripcion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Descripción
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-plantilla-del-producto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Plantilla del Producto
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Plantilla del Producto">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#portada" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Portada
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#resumen-ejecutivo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resumen Ejecutivo
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#seccion-1-especificacion-de-requerimientos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sección 1: Especificación de Requerimientos
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Sección 1: Especificación de Requerimientos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-requerimientos-funcionales" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 Requerimientos Funcionales
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-requerimientos-no-funcionales" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 Requerimientos No Funcionales
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13-reglas-de-negocio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3 Reglas de Negocio
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#14-restricciones-del-sistema" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4 Restricciones del Sistema
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#15-historias-de-usuario-muestra-representativa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5 Historias de Usuario (muestra representativa)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#seccion-2-prototipo-navegable" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sección 2: Prototipo Navegable
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#seccion-3-diseno-arquitectonico" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sección 3: Diseño Arquitectónico
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Sección 3: Diseño Arquitectónico">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-vista-de-contenedores" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 Vista de contenedores
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-diagrama-de-despliegue" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 Diagrama de despliegue
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-registro-de-decisiones-arquitectonicas-adr" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 Registro de decisiones arquitectónicas (ADR)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#seccion-4-diseno-detallado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sección 4: Diseño Detallado
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Sección 4: Diseño Detallado">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-diagrama-de-secuencia-chat-rag-del-centro-de-estudio-ia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 Diagrama de secuencia — Chat RAG del Centro de Estudio IA
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42-diagrama-de-secuencia-generacion-de-sesion-de-clase-docente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2 Diagrama de secuencia — Generación de sesión de clase (Docente)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#43-diagrama-de-estados-pension-pagos_pensionestado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3 Diagrama de estados — Pensión (pagos_pension.estado)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#44-modelo-de-dominio-clases-principales" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.4 Modelo de dominio (clases principales)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#anexos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Anexos
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-rubrica-de-evaluacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Rúbrica de Evaluación
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../entregable2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE022 - Entregable 2: Plataforma de Datos del Sistema
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../entregable3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE023 - Entregable 3: Sistema de Software Funcional Integrado
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../entregable4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE024 - Entregable 4: Calidad, Operación y Evolución del Sistema
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../entregable5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CE0217 - Entregable 5: Presentación, Video pitch y Sustentación Final
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="ce021-entregable-1-requerimientos-y-diseno-del-sistema">CE021 - Entregable 1: Requerimientos y Diseño del Sistema</h1>
+<h2 id="1-descripcion">1. Descripción</h2>
+<p>Este entregable define, valida y diseña la solución <strong>Yana</strong> antes de su construcción. Incluye la especificación de requerimientos funcionales y no funcionales, las reglas de negocio de la Academia SERUNA, el prototipo navegable (sistema de diseño <em>Antigravity</em> + manual de marca Yana), el diseño arquitectónico sobre Next.js 16 y Supabase, y los modelos de diseño detallado (UML) de los flujos críticos: chat RAG con materiales, generación de sesiones de clase con IA y control de pensiones.</p>
+<h2 id="2-plantilla-del-producto">2. Plantilla del Producto</h2>
+<h3 id="portada">Portada</h3>
+<ul>
+<li><strong>Título del Proyecto:</strong> Yana — Copiloto de Aprendizaje y Enseñanza</li>
+<li><strong>Línea de Evaluación:</strong> CE02: Ingeniería de Software</li>
+<li><strong>Entregable:</strong> Entregable 1: Requerimientos y Diseño del Sistema</li>
+<li><strong>Responsable:</strong> Romel Gutierrez</li>
+<li><strong>Semestre:</strong> 2026-I</li>
+<li><strong>Fecha:</strong> Julio 2026</li>
+</ul>
+<h3 id="resumen-ejecutivo">Resumen Ejecutivo</h3>
+<p>La Academia SERUNA (≈200 alumnos en primaria, secundaria y pre-universitaria) gestiona su operación académica y financiera de forma manual: los docentes invierten gran parte de su tiempo en tareas administrativas, los padres no tienen visibilidad del rendimiento de sus hijos y la dirección no controla la morosidad de pensiones en tiempo real.</p>
+<p>Yana responde a ese problema con una plataforma web multi-rol construida sobre Next.js 16 y Supabase, con un núcleo de IA (Google Gemini) que permite a los alumnos "chatear" con sus materiales de estudio (estilo NotebookLM), a los docentes generar sílabos y sesiones de clase con un clic, y a la dirección monitorear finanzas, morosidad y costos de IA desde dashboards dedicados.</p>
+<p>Este documento especifica <strong>5 módulos</strong> (Alumno, Docente, Padre, Dueño, Admin) con sus requerimientos funcionales y no funcionales, valida el alcance con los stakeholders de la academia, y define una arquitectura de tres capas — cliente (React Server Components + islas interactivas), servidor (Server Actions y API Routes) y servicios gestionados (Supabase para datos/auth/storage y Gemini para IA) — con trazabilidad completa entre requerimientos, prototipo y diseño.</p>
+<h3 id="seccion-1-especificacion-de-requerimientos">Sección 1: Especificación de Requerimientos</h3>
+<h4 id="11-requerimientos-funcionales">1.1 Requerimientos Funcionales</h4>
+<p><strong>Módulo Alumno (RF-A)</strong></p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requerimiento</th>
+<th>Prioridad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RF-A01</td>
+<td>El alumno puede crear cuadernos de estudio IA y subir/vincular fuentes (PDF, texto, web, YouTube) para chatear con ellas</td>
+<td>Alta</td>
+</tr>
+<tr>
+<td>RF-A02</td>
+<td>La IA genera resúmenes, mapas mentales, quizzes, flashcards, tablas e infografías a partir de las fuentes del cuaderno</td>
+<td>Alta</td>
+</tr>
+<tr>
+<td>RF-A03</td>
+<td>El alumno visualiza rutas de aprendizaje gamificadas (nodos con XP, monedas y niveles jefe) por curso</td>
+<td>Alta</td>
+</tr>
+<tr>
+<td>RF-A04</td>
+<td>El alumno rinde simuladores de examen con retroalimentación inmediata de la IA</td>
+<td>Alta</td>
+</tr>
+<tr>
+<td>RF-A05</td>
+<td>El sistema registra XP, rachas de días consecutivos, monedas, nivel e insignias del alumno</td>
+<td>Media</td>
+</tr>
+<tr>
+<td>RF-A06</td>
+<td>El alumno accede a la biblioteca digital de recursos por sesión (videos, documentos)</td>
+<td>Media</td>
+</tr>
+<tr>
+<td>RF-A07</td>
+<td>El alumno avanza por sesiones de clase estructuradas en pasos (Propósito, Motivación, Explica, Aplica, Crea) con registro de progreso</td>
+<td>Alta</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Módulo Docente (RF-D)</strong></p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requerimiento</th>
+<th>Prioridad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RF-D01</td>
+<td>El docente genera la dosificación del sílabo por semanas a partir del libro guía usando IA (plantillas de sílabo)</td>
+<td>Alta</td>
+</tr>
+<tr>
+<td>RF-D02</td>
+<td>El docente genera la estructura de la sesión del día con IA: Propósito, Motivación, Explica, Aplica, Crea</td>
+<td>Alta</td>
+</tr>
+<tr>
+<td>RF-D03</td>
+<td>El docente gestiona unidades, sesiones, recursos, tareas y evaluaciones de sus cursos asignados</td>
+<td>Alta</td>
+</tr>
+<tr>
+<td>RF-D04</td>
+<td>El docente registra asistencia por curso y fecha (presente, tardanza, falta, justificada)</td>
+<td>Alta</td>
+</tr>
+<tr>
+<td>RF-D05</td>
+<td>El docente registra notas y califica entregas de tareas con comentarios</td>
+<td>Alta</td>
+</tr>
+<tr>
+<td>RF-D06</td>
+<td>La IA genera bancos de preguntas (opción múltiple, V/F, desarrollo) a partir del material subido</td>
+<td>Media</td>
+</tr>
+<tr>
+<td>RF-D07</td>
+<td>El docente administra su calendario de clases, reuniones, exámenes y tareas</td>
+<td>Baja</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Módulo Padre (RF-P)</strong></p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requerimiento</th>
+<th>Prioridad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RF-P01</td>
+<td>El padre visualiza el rendimiento (notas, asistencia, progreso) de sus hijos vinculados en tiempo real</td>
+<td>Alta</td>
+</tr>
+<tr>
+<td>RF-P02</td>
+<td>El padre consulta su estado de cuenta de pensiones (pendiente, pagado, vencido) con cronograma</td>
+<td>Alta</td>
+</tr>
+<tr>
+<td>RF-P03</td>
+<td>El padre recibe comunicados y circulares de la academia</td>
+<td>Media</td>
+</tr>
+<tr>
+<td>RF-P04</td>
+<td>El padre recibe alertas inteligentes cuando el alumno baja su rendimiento o registra inasistencias</td>
+<td>Media</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Módulo Dueño (RF-O)</strong></p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requerimiento</th>
+<th>Prioridad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RF-O01</td>
+<td>El dueño visualiza ingresos vs. gastos mensuales en el dashboard financiero</td>
+<td>Alta</td>
+</tr>
+<tr>
+<td>RF-O02</td>
+<td>El sistema genera el reporte de morosidad automático (quién debe, cuánto y desde cuándo)</td>
+<td>Alta</td>
+</tr>
+<tr>
+<td>RF-O03</td>
+<td>El dueño genera y controla el cronograma de pensiones por período, nivel y tarifa</td>
+<td>Alta</td>
+</tr>
+<tr>
+<td>RF-O04</td>
+<td>El dueño monitorea el consumo de tokens de IA y su costo (USD) por función y usuario</td>
+<td>Media</td>
+</tr>
+<tr>
+<td>RF-O05</td>
+<td>El dueño visualiza KPIs académicos y gestión de vacantes por nivel</td>
+<td>Media</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Módulo Admin (RF-M)</strong></p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requerimiento</th>
+<th>Prioridad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RF-M01</td>
+<td>El admin crea y gestiona usuarios con roles (alumno, docente, padre, admin, owner)</td>
+<td>Alta</td>
+</tr>
+<tr>
+<td>RF-M02</td>
+<td>El admin configura la estructura académica: períodos, niveles, grados, cursos, matrículas e inscripciones</td>
+<td>Alta</td>
+</tr>
+<tr>
+<td>RF-M03</td>
+<td>El admin vincula padres con alumnos (relación tutor)</td>
+<td>Alta</td>
+</tr>
+<tr>
+<td>RF-M04</td>
+<td>El sistema registra auditoría de movimientos (audit logs)</td>
+<td>Media</td>
+</tr>
+</tbody>
+</table>
+<h4 id="12-requerimientos-no-funcionales">1.2 Requerimientos No Funcionales</h4>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Categoría</th>
+<th>Requerimiento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RNF-01</td>
+<td>Seguridad</td>
+<td>Toda tabla de datos tiene Row Level Security (RLS) activo; cada rol solo accede a sus datos</td>
+</tr>
+<tr>
+<td>RNF-02</td>
+<td>Seguridad</td>
+<td>Autenticación gestionada por Supabase Auth con protección de rutas vía middleware de Next.js</td>
+</tr>
+<tr>
+<td>RNF-03</td>
+<td>Rendimiento</td>
+<td>Renderizado con React Server Components y streaming; carga inicial &lt; 3 s en conexión 4G</td>
+</tr>
+<tr>
+<td>RNF-04</td>
+<td>Usabilidad</td>
+<td>Interfaz 100 % en español, tono directo y alentador según manual de marca; PWA-friendly para padres</td>
+</tr>
+<tr>
+<td>RNF-05</td>
+<td>Diseño</td>
+<td>Cumplimiento estricto del sistema de diseño <em>Antigravity</em> y la paleta de marca (indigo #6366E6, ámbar solo gamificación)</td>
+</tr>
+<tr>
+<td>RNF-06</td>
+<td>Escalabilidad</td>
+<td>Arquitectura multi-institucional (SaaS): la estructura académica es configurable por período/nivel/grado</td>
+</tr>
+<tr>
+<td>RNF-07</td>
+<td>Mantenibilidad</td>
+<td>TypeScript estricto en todo el proyecto; componentes RSC por defecto, <code>"use client"</code> solo con interactividad</td>
+</tr>
+<tr>
+<td>RNF-08</td>
+<td>Costos</td>
+<td>El consumo de IA se registra por token y función (<code>ai_token_usage</code>) para asegurar rentabilidad</td>
+</tr>
+<tr>
+<td>RNF-09</td>
+<td>Disponibilidad</td>
+<td>Objetivo de disponibilidad 99.5 % mensual (ver línea de Infraestructura, SLA)</td>
+</tr>
+</tbody>
+</table>
+<h4 id="13-reglas-de-negocio">1.3 Reglas de Negocio</h4>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Regla</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RN-01</td>
+<td>Un alumno se <strong>matricula</strong> en un nivel/grado dentro de un período; la matrícula habilita <strong>inscripciones</strong> a cursos específicos</td>
+</tr>
+<tr>
+<td>RN-02</td>
+<td>El nivel Pre-universitaria no registra grados (grado_id nulo)</td>
+</tr>
+<tr>
+<td>RN-03</td>
+<td>Las pensiones se generan por tarifa de nivel y período, con día de vencimiento configurable (1–28); estados: pendiente → pagado / vencido / anulado</td>
+</tr>
+<tr>
+<td>RN-04</td>
+<td>Solo el docente asignado al curso puede registrar asistencia y notas de ese curso</td>
+</tr>
+<tr>
+<td>RN-05</td>
+<td>Un padre solo ve la información de los alumnos con los que tiene relación activa (padre, madre, apoderado)</td>
+</tr>
+<tr>
+<td>RN-06</td>
+<td>El XP y las monedas solo se otorgan por acciones de aprendizaje verificables (sesión completada, quiz aprobado, nodo de ruta superado)</td>
+</tr>
+<tr>
+<td>RN-07</td>
+<td>La asistencia admite un único registro por alumno, curso y fecha</td>
+</tr>
+</tbody>
+</table>
+<h4 id="14-restricciones-del-sistema">1.4 Restricciones del Sistema</h4>
+<ul>
+<li>Presupuesto de operación limitado: servicios gestionados de capa gratuita/baja (Supabase, Gemini Flash) y una sola instancia EC2.</li>
+<li>El contenido educativo lo proveen los docentes; la IA no genera contenido sin fuentes.</li>
+<li>Normativa peruana de protección de datos personales (Ley N.° 29733), crítica por tratarse de datos de menores.</li>
+</ul>
+<h4 id="15-historias-de-usuario-muestra-representativa">1.5 Historias de Usuario (muestra representativa)</h4>
+<blockquote>
+<p><strong>HU-01 — Chat con materiales (Alumno)</strong>
+<em>Como</em> alumno de secundaria, <em>quiero</em> hacerle preguntas a mis PDFs de física, <em>para</em> entender los temas sin releer todo el libro.
+<strong>Criterios de aceptación:</strong> dado un cuaderno con al menos una fuente en estado <code>ready</code>, cuando pregunto algo, la IA responde citando el contenido de la fuente; si no hay fuentes, el chat me pide agregar una.</p>
+<p><strong>HU-02 — Sesión con un clic (Docente)</strong>
+<em>Como</em> docente, <em>quiero</em> generar la estructura de mi clase de hoy con IA, <em>para</em> dedicar mi tiempo a enseñar y no a llenar formatos.
+<strong>Criterios de aceptación:</strong> dada una sesión de un curso, cuando pido generarla, obtengo los 5 pasos (Propósito, Motivación, Explica, Aplica, Crea) editables antes de publicar.</p>
+<p><strong>HU-03 — Estado de cuenta (Padre)</strong>
+<em>Como</em> apoderado, <em>quiero</em> ver qué pensiones debo y cuáles pagué, <em>para</em> mantenerme al día sin llamar a la academia.
+<strong>Criterios de aceptación:</strong> veo el cronograma del período activo con estado y fecha de vencimiento por cuota, y el detalle del método de pago cuando ya pagué.</p>
+<p><strong>HU-04 — Morosidad (Dueño)</strong>
+<em>Como</em> dueño de la academia, <em>quiero</em> un reporte automático de morosidad, <em>para</em> tomar decisiones de cobranza sin revisar cuadernos.
+<strong>Criterios de aceptación:</strong> el reporte lista alumnos con cuotas vencidas, monto acumulado y antigüedad de la deuda, filtrable por nivel.</p>
+</blockquote>
+<h3 id="seccion-2-prototipo-navegable">Sección 2: Prototipo Navegable</h3>
+<p>El prototipo de Yana se rige por dos fuentes de verdad visual:</p>
+<ol>
+<li><strong>Sistema de diseño Antigravity</strong> (<code>antigravity/</code> en el repositorio): pantallas de referencia por módulo (Alumno, Docente, Padre, Admin, Dueño). Regla de oro: ningún componente inventa patrones visuales propios.</li>
+<li><strong>Manual de marca Yana</strong>: paleta indigo (#6366E6) para marca/acciones/IA, ámbar (#F5A623) reservado exclusivamente a gamificación, neutros pizarra para el ~90 % de cada pantalla; tipografías Plus Jakarta Sans (títulos) e Inter (cuerpo).</li>
+</ol>
+<p><strong>Flujo de navegación implementado</strong> (el prototipo evolucionó a producto funcional):</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/flujo-navegacion-implementado.png" data-desc-position="bottom"><img alt="Flujo de navegación implementado (el prototipo evolucionó a producto funcional)" src="../../img/flujo-navegacion-implementado.png"></a></p>
+<pre class="mermaid"><code>flowchart TD
+  L[/login/] --&gt;|rol alumno| A[/alumno/dashboard/]
+  L --&gt;|rol docente| D[/docente/dashboard/]
+  L --&gt;|rol padre| P[/padre/dashboard/]
+  L --&gt;|rol owner| O[/owner/financials/]
+  L --&gt;|rol admin| M[/admin/dashboard/]
+
+  A --&gt; A1[ai-study&lt;br/&gt;Centro de estudio IA]
+  A --&gt; A2[learning-paths&lt;br/&gt;Rutas gamificadas]
+  A --&gt; A3[exams · library · achievements · cursos]
+
+  D --&gt; D1[class-planning&lt;br/&gt;Copiloto de planificación]
+  D --&gt; D2[cursos · students · calendar]
+
+  P --&gt; P1[rendimiento · pagos · comunicaciones · alertas]
+  O --&gt; O1[financials · morosidad · pensiones · ai-costs · kpis · growth]
+  M --&gt; M1[academic-config · users · audit-logs · settings]</code></pre>
+<blockquote>
+<p>📎 Pendiente: insertar capturas de las pantallas principales por módulo (<code>![Pantalla](../assets/...png)</code>) y el acta de validación con la dirección de la Academia SERUNA.</p>
+</blockquote>
+<h3 id="seccion-3-diseno-arquitectonico">Sección 3: Diseño Arquitectónico</h3>
+<h4 id="31-vista-de-contenedores">3.1 Vista de contenedores</h4>
+<pre class="mermaid"><code>flowchart TB
+  subgraph Cliente["Navegador (alumno, docente, padre, dueño, admin)"]
+    UI[React 19 · RSC + islas 'use client'&lt;br/&gt;Tailwind CSS v4 · sistema Yana]
+  end
+
+  subgraph Servidor["AWS EC2 — Next.js 16 (App Router)"]
+    MW[Middleware&lt;br/&gt;protección de rutas por rol]
+    RSC[Server Components&lt;br/&gt;fetch de datos]
+    SA[Server Actions&lt;br/&gt;auth · course · asistencia · pensiones · gamification]
+    API[API Routes&lt;br/&gt;/api/ai-study · /api/owner]
+  end
+
+  subgraph Gestionados["Servicios gestionados"]
+    SB[(Supabase&lt;br/&gt;PostgreSQL + RLS · Auth · Storage)]
+    GM[Google Gemini&lt;br/&gt;chat RAG · generación de contenido]
+  end
+
+  UI --&gt; MW --&gt; RSC
+  UI --&gt; SA
+  UI --&gt; API
+  RSC --&gt; SB
+  SA --&gt; SB
+  API --&gt; SB
+  API --&gt; GM
+  SA --&gt; GM</code></pre>
+<h4 id="32-diagrama-de-despliegue">3.2 Diagrama de despliegue</h4>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/diagrama-despliegue.png" data-desc-position="bottom"><img alt="Diagrama de despliegue" src="../../img/diagrama-despliegue.png"></a></p>
+<pre class="mermaid"><code>flowchart LR
+  subgraph AWS["AWS us-east-1 · VPC 10.0.0.0/16"]
+    subgraph EC2["EC2 (subred pública)"]
+      NG[Nginx :443&lt;br/&gt;reverse proxy + TLS] --&gt; ND[Node.js&lt;br/&gt;next start :3000]
+    end
+  end
+  Internet((Internet)) --&gt; NG
+  ND --&gt; SB[(Supabase Cloud)]
+  ND --&gt; GM[Gemini API]</code></pre>
+<p>El detalle de red, seguridad y centro de datos se desarrolla en la línea <a href="../../Infraestructura/entregable1/">CE03 Infraestructura</a>.</p>
+<h4 id="33-registro-de-decisiones-arquitectonicas-adr">3.3 Registro de decisiones arquitectónicas (ADR)</h4>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Decisión</th>
+<th>Alternativas</th>
+<th>Justificación</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ADR-01</td>
+<td>Next.js 16 App Router con RSC</td>
+<td>SPA React + API separada</td>
+<td>Un solo despliegue, streaming, menos JS al cliente, Server Actions eliminan una capa de API propia</td>
+</tr>
+<tr>
+<td>ADR-02</td>
+<td>Supabase como BaaS</td>
+<td>PostgreSQL autogestionado + Auth propia</td>
+<td>Auth, RLS, Storage y Realtime listos; RLS lleva la autorización al dato, no solo a la ruta</td>
+</tr>
+<tr>
+<td>ADR-03</td>
+<td>Google Gemini para IA</td>
+<td>OpenAI, Anthropic</td>
+<td>File API para RAG sobre PDFs, costo bajo (Flash), integración con el flujo NotebookLM</td>
+</tr>
+<tr>
+<td>ADR-04</td>
+<td>Server Actions para mutaciones</td>
+<td>API REST propia</td>
+<td>Tipado extremo a extremo, revalidación integrada con el App Router</td>
+</tr>
+<tr>
+<td>ADR-05</td>
+<td>Registro de tokens IA en BD (<code>ai_token_usage</code>)</td>
+<td>Confiar en el billing del proveedor</td>
+<td>El dueño necesita costo por función/usuario para asegurar rentabilidad (RF-O04)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="seccion-4-diseno-detallado">Sección 4: Diseño Detallado</h3>
+<h4 id="41-diagrama-de-secuencia-chat-rag-del-centro-de-estudio-ia">4.1 Diagrama de secuencia — Chat RAG del Centro de Estudio IA</h4>
+<pre class="mermaid"><code>sequenceDiagram
+  actor Al as Alumno
+  participant UI as ai-study (client)
+  participant API as /api/ai-study/notebooks
+  participant SB as Supabase
+  participant GM as Gemini
+
+  Al-&gt;&gt;UI: Sube PDF al cuaderno
+  UI-&gt;&gt;API: POST fuente
+  API-&gt;&gt;GM: Upload File API
+  GM--&gt;&gt;API: gemini_file_uri
+  API-&gt;&gt;SB: insert ai_notebook_sources (status: ready)
+  Al-&gt;&gt;UI: Pregunta sobre el material
+  UI-&gt;&gt;API: POST mensaje
+  API-&gt;&gt;SB: select fuentes del cuaderno (RLS: user_id)
+  API-&gt;&gt;GM: generateContent(pregunta + file_uris)
+  GM--&gt;&gt;API: respuesta fundamentada
+  API-&gt;&gt;SB: insert ai_token_usage (tokens, costo)
+  API--&gt;&gt;UI: respuesta en streaming</code></pre>
+<h4 id="42-diagrama-de-secuencia-generacion-de-sesion-de-clase-docente">4.2 Diagrama de secuencia — Generación de sesión de clase (Docente)</h4>
+<pre class="mermaid"><code>sequenceDiagram
+  actor Do as Docente
+  participant CP as class-planning (client)
+  participant SA as Server Action
+  participant GM as Gemini
+  participant SB as Supabase
+
+  Do-&gt;&gt;CP: "Generar sesión de hoy"
+  CP-&gt;&gt;SA: generarSesion(sesion_id)
+  SA-&gt;&gt;SB: contexto del curso/unidad/sesión
+  SA-&gt;&gt;GM: prompt pedagógico (5 pasos)
+  GM--&gt;&gt;SA: Propósito · Motivación · Explica · Aplica · Crea
+  SA-&gt;&gt;SB: upsert material_sesion_pasos
+  SA--&gt;&gt;CP: revalidatePath → sesión lista para editar</code></pre>
+<h4 id="43-diagrama-de-estados-pension-pagos_pensionestado">4.3 Diagrama de estados — Pensión (<code>pagos_pension.estado</code>)</h4>
+<pre class="mermaid"><code>stateDiagram-v2
+  [*] --&gt; pendiente : cronograma generado
+  pendiente --&gt; pagado : registro de pago
+  pendiente --&gt; vencido : pasa fecha_vencimiento
+  vencido --&gt; pagado : pago tardío
+  pendiente --&gt; anulado : corrección administrativa
+  vencido --&gt; anulado : corrección administrativa
+  pagado --&gt; [*]</code></pre>
+<h4 id="44-modelo-de-dominio-clases-principales">4.4 Modelo de dominio (clases principales)</h4>
+<pre class="mermaid"><code>classDiagram
+  class Profile { +role: alumno|docente|padre|admin|owner +xp +streak_days +coins }
+  class Periodo { +nombre +tipo +activo }
+  class Nivel { +slug: primaria|secundaria|pre-universitaria }
+  class CursoAcademico { +nombre +horas_semanales }
+  class Matricula { +estado }
+  class Inscripcion { +estado +nota_final }
+  class SesionCurso { +titulo +estado_desarrollo }
+  class PagoPension { +concepto +monto +estado }
+  class AiNotebook { +title +source_count }
+
+  Profile "1" --&gt; "*" Matricula : alumno
+  Matricula "1" --&gt; "*" Inscripcion
+  Inscripcion "*" --&gt; "1" CursoAcademico
+  CursoAcademico "*" --&gt; "1" Nivel
+  CursoAcademico "*" --&gt; "1" Periodo
+  CursoAcademico "1" --&gt; "*" SesionCurso : unidades
+  Profile "1" --&gt; "*" PagoPension : alumno
+  Profile "1" --&gt; "*" AiNotebook : user
+  Profile "1" --&gt; "*" Profile : relacion_padre_alumno</code></pre>
+<p>El modelo de datos físico completo (33 tablas) se documenta en el <a href="../entregable2/">Entregable 2</a>.</p>
+<h3 id="anexos">Anexos</h3>
+<ul>
+<li><strong>Matriz de trazabilidad de requerimientos</strong> (extracto):</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Requerimiento</th>
+<th>Prototipo (ruta)</th>
+<th>Componente de diseño</th>
+<th>Tabla(s)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RF-A01/A02</td>
+<td><code>/alumno/ai-study</code></td>
+<td>Secuencia 4.1</td>
+<td><code>ai_notebooks</code>, <code>ai_notebook_sources</code>, <code>ai_notebook_cards</code></td>
+</tr>
+<tr>
+<td>RF-A03/A05</td>
+<td><code>/alumno/learning-paths</code>, <code>/alumno/achievements</code></td>
+<td>Modelo de dominio</td>
+<td><code>learning_paths</code>, <code>path_nodes</code>, <code>challenges</code>, <code>badges</code>, <code>profiles</code></td>
+</tr>
+<tr>
+<td>RF-D02</td>
+<td><code>/docente/class-planning</code></td>
+<td>Secuencia 4.2</td>
+<td><code>sesiones_curso</code>, <code>material_sesion_pasos</code></td>
+</tr>
+<tr>
+<td>RF-D04</td>
+<td><code>/docente/students</code></td>
+<td>RN-07</td>
+<td><code>asistencias</code></td>
+</tr>
+<tr>
+<td>RF-P02 / RF-O02/O03</td>
+<td><code>/padre/pagos</code>, <code>/owner/morosidad</code>, <code>/owner/pensiones</code></td>
+<td>Estados 4.3</td>
+<td><code>pagos_pension</code>, <code>tarifas_pension</code></td>
+</tr>
+<tr>
+<td>RF-O04</td>
+<td><code>/owner/ai-costs</code></td>
+<td>ADR-05</td>
+<td><code>ai_token_usage</code></td>
+</tr>
+<tr>
+<td>RF-M02</td>
+<td><code>/admin/academic-config</code></td>
+<td>RN-01/RN-02</td>
+<td><code>periodos</code>, <code>niveles</code>, <code>grados</code>, <code>cursos_academicos</code>, <code>matriculas</code>, <code>inscripciones</code></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>📎 Pendiente: acta de validación de requerimientos firmada por los stakeholders de la Academia SERUNA (dirección, un docente, un padre de familia).</p>
+</blockquote>
+<h2 id="3-rubrica-de-evaluacion">3. Rúbrica de Evaluación</h2>
+<table>
+<thead>
+<tr>
+<th>Criterio oficial</th>
+<th>Dónde se evidencia en este documento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Completitud y claridad de requerimientos (SRS: RF, RNF, reglas, restricciones)</td>
+<td>Sección 1 (1.1–1.4)</td>
+</tr>
+<tr>
+<td>Coherencia entre requerimientos, prototipos y diseño</td>
+<td>Matriz de trazabilidad (Anexos) + Sección 2</td>
+</tr>
+<tr>
+<td>Definición de arquitectura del sistema</td>
+<td>Sección 3 (contenedores, despliegue, ADR)</td>
+</tr>
+<tr>
+<td>Modelado del sistema (UML)</td>
+<td>Sección 4 (secuencia, estados, clases)</td>
+</tr>
+<tr>
+<td>Trazabilidad de requerimientos</td>
+<td>Anexos — matriz RF → ruta → diseño → tablas</td>
+</tr>
+<tr>
+<td>Validación con stakeholders</td>
+<td>Historias de usuario con criterios de aceptación + acta pendiente en Anexos</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.expand", "toc.integrate"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>
