@@ -81,12 +81,16 @@ flowchart TB
 
 **Equivalencias con redes tradicionales:** las subredes cumplen el rol de **VLANs** (dominios de segmentación L3), la subred pública actúa como **DMZ**, los **Security Groups** son firewalls con estado por instancia y las **Network ACLs** son listas de control sin estado por subred.
 
+![plan-de-direccionamiento](../img/plan-de-direccionamiento.png)
+
 #### 2.3 Tabla de rutas
 
 | Tabla | Asociada a | Destino | Objetivo |
 |---|---|---|---|
 | rt-public | yana-public-a | 10.0.0.0/16 → local · 0.0.0.0/0 → IGW | Salida/entrada a Internet |
 | rt-private | yana-private-a | 10.0.0.0/16 → local | Sin ruta a Internet (aislamiento) |
+
+![tabla-de-rutas](../img/tabla-de-rutas.png)
 
 ### Sección 3: Incorporación de Redundancia
 
